@@ -106,7 +106,7 @@ Phone photos are often 3–8 MB. Shrink them to about 2000px wide (under ~500 KB
 
 ### Blog: `_posts/`
 
-Add a file named `YYYY-MM-DD-short-title.md`, for example `_posts/2026-11-15-our-halloween-show.md`. **Scheduling:** give it a future date and it stays hidden until that day. The *Publish scheduled posts* action (`.github/workflows/publish-scheduled-posts.yml`) rebuilds the site every morning, so the post goes live on its date by itself. Tables in posts are styled automatically.
+Add a file named `YYYY-MM-DD-short-title.md`, for example `_posts/2026-11-15-our-halloween-show.md`. **Scheduling:** give it a future date and it stays hidden until that day. The *Publish scheduled posts* action (`.github/workflows/publish-scheduled-posts.yml`) rebuilds the site every morning, so the post goes live on its date by itself. Note: GitHub turns off scheduled workflows after 60 days with no commits to the repo, which would quietly stop scheduled posts. If the site has gone two months without a change, check the **Actions** tab and re-enable the workflow (or run it once by hand). Tables in posts are styled automatically.
 
 Example:
 
@@ -148,12 +148,12 @@ The things that move rankings most happen off the site:
 
 ## Email: contact@spottedzebra.party
 
-The site shows **contact@spottedzebra.party** everywhere (links, booking section, press kit, Google data). Cloudflare Email Routing (free) forwards it to **SpottedZebraMusic@gmail.com**, so the Gmail address never appears on the site. To change the address shown, edit `email` in `js/data.js` (and the `mailto:` links in `index.html` and `press.html`).
+The site shows **contact@spottedzebra.party** everywhere (links, booking section, press kit, Google data). Cloudflare Email Routing (free) forwards it to the band's Gmail account, so the Gmail address never appears on the site. To change the address shown, edit `email` in `js/data.js` (and the `mailto:` links in `index.html` and `press.html`).
 
 **Receiving (Cloudflare):**
 1. In Cloudflare, open **spottedzebra.party → Email → Email Routing**. (It's already enabled: the MX and SPF records are in place.)
-2. Under **Destination addresses**, make sure `SpottedZebraMusic@gmail.com` is listed and verified.
-3. Under **Routing rules → Custom addresses**, create `contact` → *Send to an email* → `SpottedZebraMusic@gmail.com`. Keep the existing `booking` rule too: the booking form and mailing list still deliver through booking@. Or turn on **Catch-all** → `SpottedZebraMusic@gmail.com` so anything@spottedzebra.party arrives.
+2. Under **Destination addresses**, make sure the band's Gmail address is listed and verified.
+3. Under **Routing rules → Custom addresses**, create `contact` → *Send to an email* → the band's Gmail address. Keep the existing `booking` rule too: the booking form and mailing list still deliver through booking@. Or turn on **Catch-all** → the band's Gmail address so anything@spottedzebra.party arrives.
 
 **Replying as contact@ from Gmail (optional):**
 1. Turn on 2-Step Verification for the Gmail account, then create an **App password** (Google Account → Security → App passwords).
@@ -161,7 +161,7 @@ The site shows **contact@spottedzebra.party** everywhere (links, booking section
 3. SMTP server `smtp.gmail.com`, port `587`, username = the full Gmail address, password = the app password, TLS. Confirm with the code Gmail sends (it arrives through the routing above).
 4. Back in Cloudflare DNS, edit the TXT record that starts with `v=spf1` so it includes Google: `v=spf1 include:_spf.mx.cloudflare.net include:_spf.google.com ~all`.
 
-**Booking form and mailing list:** both post to FormSubmit (`formEndpoint` in `js/data.js`), which emails each one to booking@spottedzebra.party (already activated, and never shown to visitors). If you ever change that address, the **first** submission sends an "Activate form" email instead; click **Activate Form** once and everything after arrives normally. Spam bots are filtered out by a hidden "honeypot" field.
+**Booking form and mailing list:** both post to FormSubmit (`formEndpoint` in `js/data.js`), which emails each one to booking@spottedzebra.party (already activated; it is not shown on the pages, but it can be read in the public `js/data.js`). If you ever change that address, the **first** submission sends an "Activate form" email instead; click **Activate Form** once and everything after arrives normally. Spam bots are filtered out by a hidden "honeypot" field.
 
 ## Hosting on GitHub Pages + spottedzebra.party
 

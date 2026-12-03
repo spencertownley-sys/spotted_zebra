@@ -13,8 +13,13 @@
   const g = canvas.getContext("2d");
   const hero = $(".hero");
   const heroVideo = $(".hero__video");
-  // Respect reduced motion: hold the video on its first frame / poster.
-  if (heroVideo && reduceMotion) { heroVideo.removeAttribute("autoplay"); heroVideo.pause(); }
+  // The video is not autoplayed or preloaded by the markup (preload="none", poster shown),
+  // so reduced-motion and Data Saver visitors never download it. Everyone else gets it here.
+  if (heroVideo && !reduceMotion && !(navigator.connection && navigator.connection.saveData)) {
+    heroVideo.preload = "auto";
+    const p = heroVideo.play();
+    if (p) p.catch(() => {});
+  }
   let W, H, DPR;
   const mouse = { x: -9999, y: -9999, tx: -9999, ty: -9999 };
 

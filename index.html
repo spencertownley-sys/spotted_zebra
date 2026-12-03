@@ -59,7 +59,7 @@ layout: null
     {%- assign hero_video = site.hero_video | strip %}
     <section class="hero{% if hero_video != "" %} hero--video{% endif %}" id="top">
       {%- if hero_video != "" %}
-      <video class="hero__video" autoplay muted loop playsinline preload="auto"{% if site.hero_poster != "" %} poster="{{ site.hero_poster }}"{% endif %} aria-hidden="true" tabindex="-1">
+      <video class="hero__video" muted loop playsinline preload="none"{% if site.hero_poster != "" %} poster="{{ site.hero_poster }}"{% endif %} aria-hidden="true" tabindex="-1">
         {%- if site.hero_video_small and site.hero_video_small != "" %}
         <source src="{{ site.hero_video_small }}" type="video/mp4" media="(max-width: 700px)">
         {%- endif %}

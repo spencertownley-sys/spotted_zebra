@@ -50,6 +50,7 @@ layout: null
     ]
   }
   </script>
+  {% include shows-jsonld.html %}
 </head>
 <body>
   {% include nav.html %}
@@ -306,6 +307,7 @@ layout: null
   </main>
 
   {% include footer.html %}
+  <script>window.SZ = window.SZ || {}; window.SZ.shows = {{ site.data.shows | jsonify }};</script>
   <script src="/js/main.js"></script>
   <script src="/js/player.js"></script>
 </body>

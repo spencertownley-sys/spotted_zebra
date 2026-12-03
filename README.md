@@ -28,16 +28,23 @@ It respects "reduced motion" settings, works with a keyboard, and is built for p
 
 Every change below can be made on github.com: open the file or folder, use the pencil icon (edit) or **Add file → Upload files**, then commit. The site updates in about a minute.
 
-### Shows, email and social links: `js/data.js`
+### Shows: `_data/shows.yml`
 
-- **Shows:** add one line per gig:
-  ```js
-  shows: [
-    { date: "2026-11-14", time: "9 PM", venue: "The Some Bar", city: "Seattle, WA", link: "" },
-  ],
+- **Shows:** add one entry per gig:
+  ```yaml
+  - date: "2026-11-14"
+    time: "9 PM"
+    venue: "The Some Bar"
+    city: "Seattle, WA"
+    link: ""
   ```
-  Add `flyer: "/assets/shows/your-flyer.jpg"` (put the image in `assets/shows/`) and the show gets a big featured card with the flyer. Optional extras: `title`, `with` (other bands), `doors`, `end`, `price`, `address`. Put a ticket URL in `link` and a **Get tickets** button appears.
-- **Pop-up:** the next show with both a `flyer` and a ticket `link` pops up on the homepage (once per visit) with its poster and a **Buy tickets** button. Add `popup: false` to a show to skip it, or set `popup: false` near the top of the shows list to turn the pop-up off.
+  Add `flyer: "/assets/shows/your-flyer.jpg"` (put the image in `assets/shows/`) and the show gets a big featured card with the flyer. Optional extras: `title`, `with` (other bands, like `["Band A", "Band B"]`), `doors`, `end`, `price`, `address`. Put a ticket URL in `link` and a **Get tickets** button appears. Keep the date in quotes.
+- The same list feeds Google's event listings: each upcoming show is written into the homepage as `MusicEvent` structured data when the site builds (with the right Pacific time offset), so search engines and AI crawlers see it without running JavaScript. Past shows drop out at the next daily rebuild.
+- **Pop-up:** the next show with both a `flyer` and a ticket `link` pops up on the homepage (once per visit) with its poster and a **Buy tickets** button. Add `popup: false` to a show to skip it, or set `popup: false` in `js/data.js` to turn the pop-up off.
+
+### Email and social links: `js/data.js`
+
+The contact email, the form endpoint and the social links.
 
 ### Homepage video: `_config.yml` + `assets/video/`
 

@@ -19,7 +19,15 @@
   };
   toggle.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
   $$("#navMenu a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
-  addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+  addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || !nav.classList.contains("is-open")) return;
+    setMenu(false);
+    toggle.focus();
+  });
+  // Tabbing out of the open full-screen menu would land on links hidden behind it: close it instead.
+  nav.addEventListener("focusout", (e) => {
+    if (nav.classList.contains("is-open") && e.relatedTarget && !nav.contains(e.relatedTarget)) setMenu(false);
+  });
 
   /* ── Mailing list signup (emails the band through the booking form service) ── */
   $$("[data-signup]").forEach((f) => f.addEventListener("submit", async (e) => {

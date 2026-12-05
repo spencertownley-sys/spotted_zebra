@@ -11,10 +11,10 @@ layout: default
   <div class="post__body">
     {{ content }}
   </div>
-  <aside class="post__cta">
+  <div class="post__cta">
     <p>Want this kind of night at your event?</p>
     <a href="/#book" class="btn btn--spot">Book Spotted Zebra</a>
-  </aside>
+  </div>
   <nav class="post__more" aria-label="More posts">
     {% if page.previous %}<a href="{{ page.previous.url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
     {% if page.next %}<a href="{{ page.next.url }}">{{ page.next.title }} &rarr;</a>{% endif %}

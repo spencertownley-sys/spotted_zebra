@@ -271,8 +271,8 @@ layout: null
             <label>Crowd size<input type="range" name="crowd" min="10" max="500" step="10" value="100"><output id="crowdOut">100 people</output></label>
           </div>
           <div class="row">
-            <label>Your name<input type="text" name="name" autocomplete="name" required></label>
-            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+            <label>Your name<input type="text" name="name" autocomplete="name" required aria-describedby="formError"></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required aria-describedby="formError"></label>
           </div>
           <label>Anything else?<textarea name="message" rows="3" placeholder="Venue, city, set length&hellip; Song requests? e.g. &ldquo;Sex on Fire&rdquo;, &ldquo;Zombie&rdquo;, &ldquo;Valerie&rdquo;"></textarea></label>
           <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>

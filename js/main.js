@@ -320,8 +320,9 @@
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const f = form.elements;
-    if (!f.name.value.trim()) { err.textContent = "Tell us your name so we know who to rock for."; f.name.focus(); return; }
-    if (!f.email.value.trim() || !f.email.checkValidity()) { err.textContent = "We need a valid email to get back to you."; f.email.focus(); return; }
+    f.name.removeAttribute("aria-invalid"); f.email.removeAttribute("aria-invalid");
+    if (!f.name.value.trim()) { err.textContent = "Tell us your name so we know who to rock for."; f.name.setAttribute("aria-invalid", "true"); f.name.focus(); return; }
+    if (!f.email.value.trim() || !f.email.checkValidity()) { err.textContent = "We need a valid email to get back to you."; f.email.setAttribute("aria-invalid", "true"); f.email.focus(); return; }
     err.textContent = "";
     const d = bookingDetails();
 

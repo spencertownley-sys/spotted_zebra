@@ -4,10 +4,10 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
-  const iframe = (id, vertical) => {
+  const iframe = (id, vertical, label) => {
     const f = document.createElement("iframe");
     f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&modestbranding=1&playsinline=1`;
-    f.title = "YouTube video player";
+    f.title = label ? `YouTube video: ${label}` : "YouTube video player";
     f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
     f.allowFullscreen = true;
     if (vertical) f.className = "is-vertical";
@@ -16,6 +16,8 @@
 
   // Pause any music from the Listen player so two things don't play at once.
   const hush = () => { const a = $("#audio"); if (a && !a.paused) a.pause(); };
+  // Song name from a facade button's aria-label ("Play X", "Play short: X", "Watch us play X").
+  const nameOf = (b) => (b.getAttribute("aria-label") || "").replace(/^(Play short: |Play |Watch us play )/, "");
 
   /* ── Homepage theater + filmstrip ───────────────────────────────────── */
   const theater = $("[data-theater]");
@@ -39,18 +41,24 @@
       const b = e.target.closest("[data-yt]");
       if (!b) return;
       hush();
-      screen.replaceChildren(iframe(b.dataset.yt));
+      // The button is replaced by the player, so move focus to the player instead of losing it.
+      const f = iframe(b.dataset.yt, false, nameOf(b));
+      screen.replaceChildren(f);
+      f.focus();
     });
 
     $$("[data-pick]").forEach((p) => p.addEventListener("click", () => {
       const id = p.dataset.pick;
-      $$("[data-pick]").forEach((x) => x.classList.toggle("is-current", x === p));
+      $$("[data-pick]").forEach((x) => {
+        x.classList.toggle("is-current", x === p);
+        if (x === p) x.setAttribute("aria-current", "true"); else x.removeAttribute("aria-current");
+      });
       title.textContent = p.dataset.song;
       artist.textContent = p.dataset.artist ? `Originally by ${p.dataset.artist}` : "";
       link.href = `https://www.youtube.com/watch?v=${id}`;
       // Already watching something? Go straight to the new clip. Otherwise just swap the poster.
       const playing = !!$("iframe", screen);
-      if (playing) { hush(); screen.replaceChildren(iframe(id)); }
+      if (playing) { hush(); screen.replaceChildren(iframe(id, false, p.dataset.song)); }
       else screen.replaceChildren(facade(id, p.dataset.song));
       theater.classList.remove("is-swapped"); void theater.offsetWidth; theater.classList.add("is-swapped");
       if (theater.getBoundingClientRect().top < 0) theater.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -75,7 +83,7 @@
       hush();
       const vertical = b.hasAttribute("data-vertical");
       frame.className = "vmodal__frame" + (vertical ? " is-vertical" : "");
-      frame.replaceChildren(iframe(b.dataset.ytModal, vertical));
+      frame.replaceChildren(iframe(b.dataset.ytModal, vertical, nameOf(b)));
       modal.hidden = false;
       document.body.style.overflow = "hidden";
       $(".lightbox__close", modal).focus();
@@ -83,6 +91,10 @@
     $(".lightbox__close", modal).addEventListener("click", close);
     modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
     addEventListener("keydown", (e) => { if (e.key === "Escape" && !modal.hidden) close(); });
+    // Keep keyboard focus inside the open dialog (Tab out of the player lands back on Close).
+    document.addEventListener("focusin", (e) => {
+      if (!modal.hidden && !modal.contains(e.target)) $(".lightbox__close", modal).focus();
+    });
   }
 
   /* ── Search on /videos/ ─────────────────────────────────────────────── */

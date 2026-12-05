@@ -32,7 +32,7 @@
 
   <ul class="filmstrip" aria-label="Choose a video">
     {%- for v in feat limit: 8 %}
-    <li><button type="button" class="filmstrip__item{% if forloop.first %} is-current{% endif %}" data-pick="{{ v.id }}" data-song="{{ v.song | escape }}" data-artist="{{ v.artist | escape }}">
+    <li><button type="button" class="filmstrip__item{% if forloop.first %} is-current{% endif %}"{% if forloop.first %} aria-current="true"{% endif %} data-pick="{{ v.id }}" data-song="{{ v.song | escape }}" data-artist="{{ v.artist | escape }}">
       <span class="filmstrip__thumb"><img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy"></span>
       <span class="filmstrip__label">{{ v.song }}</span>
     </button></li>

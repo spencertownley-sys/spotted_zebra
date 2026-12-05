@@ -25,7 +25,8 @@
   $$("[data-signup]").forEach((f) => f.addEventListener("submit", async (e) => {
     e.preventDefault();
     const email = f.elements.email, msg = $(".signup__msg", f), btn = $("button", f);
-    if (!email.value.trim() || !email.checkValidity()) { msg.textContent = "That email doesn't look quite right."; email.focus(); return; }
+    if (!email.value.trim() || !email.checkValidity()) { msg.textContent = "That email doesn't look quite right."; email.setAttribute("aria-invalid", "true"); email.focus(); return; }
+    email.removeAttribute("aria-invalid");
     if (!SZ.formEndpoint) {
       location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Add me to the Spotted Zebra list") + "&body=" + encodeURIComponent(email.value);
       return;
@@ -86,6 +87,10 @@
     $(".lightbox__prev", box).addEventListener("click", () => show(i - 1));
     $(".lightbox__next", box).addEventListener("click", () => show(i + 1));
     box.addEventListener("click", (e) => { if (e.target === box) close(); });
+    // Keep keyboard focus inside the open viewer.
+    document.addEventListener("focusin", (e) => {
+      if (!box.hidden && !box.contains(e.target)) $(".lightbox__close", box).focus();
+    });
     addEventListener("keydown", (e) => {
       if (box.hidden) return;
       if (e.key === "Escape") close();

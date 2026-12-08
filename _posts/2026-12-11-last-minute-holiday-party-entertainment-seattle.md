@@ -5,7 +5,7 @@ description: "Still need entertainment for a December holiday party in Seattle? 
 
 **Quick answer:** You can still book a live band for a December holiday party in Seattle. Be flexible on the **night**, send the band your **date, venue, guest count and hours** in your first message, and have a **sound plan** ready. **Spotted Zebra has Friday and Saturday nights open in December**, apart from the Christmas and New Year's holidays.
 
-It's late November, the party's on the calendar and the entertainment line on the planning doc is still blank. Don't panic. Here's how to fill it fast.
+It's December, the party's on the calendar and the entertainment line on the planning doc is still blank. Don't panic. Here's how to fill it fast.
 
 ## Why it's not too late
 
@@ -46,4 +46,4 @@ If you send all the details at once, many bands can confirm in a day or two.
 **Is Spotted Zebra available in December 2026?**
 Most Friday and Saturday nights, apart from the Christmas and New Year's holidays. [Ask about your date](/#book).
 
-Planning the party itself? Read our guides to [company holiday parties](/blog/hiring-a-band-for-a-seattle-company-holiday-party/) and [holiday house parties](/blog/holiday-house-party-with-a-live-band/).
+Planning the party itself? Read our guide to [company holiday parties](/blog/hiring-a-band-for-a-seattle-company-holiday-party/), or see [what a cover band costs in Seattle](/blog/how-much-does-a-cover-band-cost-in-seattle/).

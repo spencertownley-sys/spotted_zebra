@@ -1,15 +1,15 @@
 ---
 title: "Where to See Live Music in Georgetown, Seattle"
-description: "A local's guide to live music in Georgetown, Seattle: Jules Maes Saloon, 9 LB Hammer, Slim's Last Chance and more, plus the next Spotted Zebra show on Airport Way."
+description: "A local's guide to live music in Georgetown, Seattle: Jules Maes Saloon, 9 LB Hammer, Slim's Last Chance and more, from a band that plays Airport Way."
 ---
 
-**Quick answer:** For live music in Georgetown, Seattle, start on **Airport Way South**. **Jules Maes Saloon**, one of Seattle's oldest bars, hosts live bands, and **9 LB Hammer** down the street is a longtime music bar. Just west, **Slim's Last Chance** is a rowdy roadhouse with live music. Spotted Zebra plays Jules Maes on **Saturday, November 28** for [Second Serving Saturday](/blog/second-serving-saturday-jules-maes-seattle/).
+**Quick answer:** For live music in Georgetown, Seattle, start on **Airport Way South**. **Jules Maes Saloon**, one of Seattle's oldest bars, hosts live bands, and **9 LB Hammer** down the street is a longtime music bar. Just west, **Slim's Last Chance** is a rowdy roadhouse with live music. Spotted Zebra played Jules Maes in February and again in November 2026, at [Second Serving Saturday](/blog/second-serving-saturday-jules-maes-seattle/).
 
 Georgetown is Seattle's old industrial neighborhood, wedged between Boeing Field and the Duwamish, and it has quietly become one of the best places in the city to catch a band in a bar that still feels like a bar. Here's where to go.
 
 ## Jules Maes Saloon
 
-**5919 Airport Way S.** One of Seattle's oldest bars, dating to the late 1800s, and a room that fills up fast when a band is on. We've played here more than once, and it's always one of our favorite nights. Our next show here is **Second Serving Saturday on November 28**, with Pink-182 and Lark vs Owl. [Get tickets](https://tickets.venuepilot.com/e/spotted-zebra-pink-182-lark-v-owl-2026-11-28-jules-maes-seattle-acaacf).
+**5919 Airport Way S.** One of Seattle's oldest bars, dating to the late 1800s, and a room that fills up fast when a band is on. We've played here more than once, and it's always one of our favorite nights. Most recently we played **Second Serving Saturday** here in November with Pink-182 and Lark vs Owl.
 
 ## 9 LB Hammer
 
@@ -38,6 +38,6 @@ Airport Way South is the center of it: Jules Maes Saloon and 9 LB Hammer both ho
 It's a historic bar with a stage that regularly hosts live bands, including Spotted Zebra.
 
 **When is Spotted Zebra playing Georgetown next?**
-Saturday, November 28, 2026, at Jules Maes Saloon. Doors at 7 PM, music 8–11 PM, 21+. [Details and tickets](/blog/second-serving-saturday-jules-maes-seattle/).
+Check our [upcoming shows](/#shows), or sign up for show alerts at the bottom of this page.
 
 Want this kind of night at your own party? [Book Spotted Zebra](/#book).

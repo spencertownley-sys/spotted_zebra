@@ -1,11 +1,11 @@
 ---
-title: "Gifts for the Music Lover in Your Life: Seattle Edition"
-description: "Black Friday gift ideas for music lovers in Seattle: local record stores, concert tickets, music lessons and live show experiences, from Seattle cover band Spotted Zebra."
+title: "Holiday Gifts for the Music Lover in Your Life: Seattle Edition"
+description: "Holiday gift ideas for music lovers in Seattle: local record stores, concert tickets, music lessons and live show experiences, from Seattle cover band Spotted Zebra."
 ---
 
 **Quick answer:** The best gifts for a Seattle music lover support the local scene: **vinyl from an independent record store** (Easy Street in West Seattle, Sonic Boom in Ballard, Silver Platters in SoDo, Daybreak in Fremont), **tickets to a local show**, **music lessons** or **live music for their next party**.
 
-It's Black Friday. Skip the mall and spend your gift money where the music actually happens.
+It's gift season. Skip the mall and spend your gift money where the music actually happens.
 
 ## 1. Records from a local shop
 
@@ -20,7 +20,7 @@ Not sure what they own? A **gift card** saves you from buying their third copy o
 
 ## 2. Tickets to a local show
 
-Concert tickets beat another sweater. Small-venue shows are cheap and close-up, and they're a great night out together. Our next one is **Second Serving Saturday at Jules Maes Saloon, Nov 28**, with tickets at $10 in advance. [Get tickets](https://tickets.venuepilot.com/e/spotted-zebra-pink-182-lark-v-owl-2026-11-28-jules-maes-seattle-acaacf).
+Concert tickets beat another sweater. Small-venue shows are cheap and close-up, and they make a great night out together. Want to know when Spotted Zebra plays next? [Check our shows](/#shows), or sign up for show alerts at the bottom of this page.
 
 ## 3. Lessons
 

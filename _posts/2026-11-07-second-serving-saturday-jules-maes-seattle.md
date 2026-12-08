@@ -4,6 +4,8 @@ description: "Pink-182, Spotted Zebra and Lark vs Owl play Jules Maes Saloon in 
 image: /assets/shows/2026-11-28-second-serving-saturday.jpg
 ---
 
+*Update: this show took place on November 28, 2026. Thanks to everyone who came out! See [upcoming shows](/#shows), or [see every song we play](/jukebox/).*
+
 **Quick answer:** Spotted Zebra plays **Second Serving Saturday** at **Jules Maes Saloon** (5919 Airport Way S, Georgetown, Seattle) on **Saturday, November 28, 2026**, with **Pink-182** and **Lark vs Owl**. Doors open at 7 PM and music runs 8–11 PM. It's a **21+** show. Tickets are **$10 in advance** or **$15 at the door**. [Get tickets here](https://tickets.venuepilot.com/e/spotted-zebra-pink-182-lark-v-owl-2026-11-28-jules-maes-seattle-acaacf).
 
 Thanksgiving weekend is the one Saturday a year when everyone's back in town and nobody wants to look at another plate of leftovers. So we're serving up something better: three bands, one historic Georgetown bar and a dance floor that won't empty out.

@@ -13,8 +13,13 @@
   const g = canvas.getContext("2d");
   const hero = $(".hero");
   const heroVideo = $(".hero__video");
-  // Respect reduced motion: hold the video on its first frame / poster.
-  if (heroVideo && reduceMotion) { heroVideo.removeAttribute("autoplay"); heroVideo.pause(); }
+  // The video is not autoplayed or preloaded by the markup (preload="none", poster shown),
+  // so reduced-motion and Data Saver visitors never download it. Everyone else gets it here.
+  if (heroVideo && !reduceMotion && !(navigator.connection && navigator.connection.saveData)) {
+    heroVideo.preload = "auto";
+    const p = heroVideo.play();
+    if (p) p.catch(() => {});
+  }
   let W, H, DPR;
   const mouse = { x: -9999, y: -9999, tx: -9999, ty: -9999 };
 
@@ -196,45 +201,7 @@
       showList.appendChild(li);
     });
 
-    // Tell Google about each show (Event rich results / "live music near me").
-    const toTime = (t) => {
-      const m = String(t || "").trim().match(/^(\d{1,2})(?::(\d{2}))?\s*(am|pm)?$/i);
-      if (!m) return "";
-      let h = +m[1];
-      if (m[3]) h = (h % 12) + (/pm/i.test(m[3]) ? 12 : 0);
-      return `T${String(h).padStart(2, "0")}:${m[2] || "00"}`;
-    };
-    const ld = document.createElement("script");
-    ld.type = "application/ld+json";
-    ld.textContent = JSON.stringify(upcoming.map((s) => ({
-      "@context": "https://schema.org",
-      "@type": "MusicEvent",
-      name: s.title ? `${s.title}: Spotted Zebra live at ${s.venue}` : `Spotted Zebra live at ${s.venue}`,
-      startDate: s.date + toTime(s.time),
-      endDate: s.end ? s.date + toTime(s.end) : undefined,
-      doorTime: s.doors ? s.date + toTime(s.doors) : undefined,
-      eventStatus: "https://schema.org/EventScheduled",
-      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-      location: {
-        "@type": "Place",
-        name: s.venue,
-        address: { "@type": "PostalAddress", streetAddress: s.address || undefined, addressLocality: (s.city || "Seattle, WA").split(",")[0].trim(), addressRegion: "WA", addressCountry: "US" },
-      },
-      performer: [{ "@type": "MusicGroup", name: "Spotted Zebra", url: "https://spottedzebra.party/" }]
-        .concat((s.with || []).map((name) => ({ "@type": "MusicGroup", name }))),
-      organizer: { "@type": "Organization", name: s.venue },
-      image: s.flyer ? new URL(s.flyer, location.origin).href : "https://spottedzebra.party/assets/img/og.jpg",
-      offers: s.price ? {
-        "@type": "Offer",
-        price: (String(s.price).match(/\$(\d+(?:\.\d+)?)/) || [])[1],
-        priceCurrency: "USD",
-        url: s.link || "https://spottedzebra.party/#shows",
-        availability: "https://schema.org/InStock",
-      } : undefined,
-      description: `Spotted Zebra, a Seattle cover band, plays 80s, 90s, 2000s and modern hits live at ${s.venue}.`,
-      url: s.link || "https://spottedzebra.party/#shows",
-    })));
-    document.head.appendChild(ld);
+    // MusicEvent structured data is rendered at build time (_includes/shows-jsonld.html).
 
     /* Pop-up poster for the next show (once per visit). */
     const next = upcoming.find((s) => s.flyer && s.link && s.popup !== false);
@@ -353,8 +320,9 @@
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const f = form.elements;
-    if (!f.name.value.trim()) { err.textContent = "Tell us your name so we know who to rock for."; f.name.focus(); return; }
-    if (!f.email.value.trim() || !f.email.checkValidity()) { err.textContent = "We need a valid email to get back to you."; f.email.focus(); return; }
+    f.name.removeAttribute("aria-invalid"); f.email.removeAttribute("aria-invalid");
+    if (!f.name.value.trim()) { err.textContent = "Tell us your name so we know who to rock for."; f.name.setAttribute("aria-invalid", "true"); f.name.focus(); return; }
+    if (!f.email.value.trim() || !f.email.checkValidity()) { err.textContent = "We need a valid email to get back to you."; f.email.setAttribute("aria-invalid", "true"); f.email.focus(); return; }
     err.textContent = "";
     const d = bookingDetails();
 

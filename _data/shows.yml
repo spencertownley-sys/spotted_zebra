@@ -1,0 +1,35 @@
+# Upcoming shows. Past dates are hidden automatically (on the page right away, and in
+# Google's event data at the next daily rebuild).
+#
+# One entry per gig. Required: date ("YYYY-MM-DD", in quotes), time (like "9 PM" or
+# "8:30 PM"), venue, city. Everything else is optional:
+#   address: street address. Fill it in when you can: it helps the show appear in
+#            Google's event listings.
+#   link:    tickets / event page (adds a "Get tickets" button)
+#   title:   event name          with:  other bands on the bill
+#   doors:   door time           end:   end time
+#   price:   ticket line, like "$10 advance · $15 at the door"
+#   flyer:   image path (full size, put it in assets/shows/); flyerSmall: smaller copy
+#   popup:   false to skip the homepage pop-up for this show
+#
+# Example:
+# - date: "2026-11-14"
+#   time: "9 PM"
+#   venue: "The Some Bar"
+#   address: "123 Main St"
+#   city: "Seattle, WA"
+#   link: ""
+
+- date: "2026-11-28"
+  time: "8 PM"
+  end: "11 PM"
+  doors: "7 PM"
+  title: "Second Serving Saturday"
+  venue: "Jules Maes Saloon"
+  address: "5919 Airport Way S"
+  city: "Seattle, WA"
+  with: ["Lark vs Owl", "Pink-182"]
+  price: "$10 advance · $15 at the door"
+  flyer: "/assets/shows/2026-11-28-second-serving-saturday.jpg"
+  flyerSmall: "/assets/shows/2026-11-28-second-serving-saturday-800.webp"
+  link: "https://tickets.venuepilot.com/e/spotted-zebra-pink-182-lark-v-owl-2026-11-28-jules-maes-seattle-acaacf"

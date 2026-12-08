@@ -1,0 +1,83 @@
+{%- comment -%}
+  MusicEvent structured data for upcoming shows, rendered at build time from _data/shows.yml
+  so crawlers that don't run JavaScript see it too. Times get the Pacific offset for their
+  date (-08:00 or -07:00, from timezone in _config.yml). Shows before the build date are left
+  out (the daily rebuild drops them), and with no upcoming shows nothing is emitted.
+{%- endcomment -%}
+{%- assign sz_today = site.time | date: "%Y-%m-%d" -%}
+{%- assign sz_count = 0 -%}
+{%- for s in site.data.shows -%}
+  {%- assign sz_d = s.date | date: "%Y-%m-%d" -%}
+  {%- if sz_d >= sz_today -%}{%- assign sz_count = sz_count | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- if sz_count > 0 %}
+<script type="application/ld+json">
+[
+{%- assign sz_first = true -%}
+{%- for s in site.data.shows -%}
+  {%- assign sz_d = s.date | date: "%Y-%m-%d" -%}
+  {%- if sz_d < sz_today -%}{%- continue -%}{%- endif -%}
+  {%- assign sz_start = sz_d | append: " " | append: s.time | date: "%s" | plus: 0 -%}
+  {%- if s.title -%}
+    {%- assign sz_name = s.title | append: ": Spotted Zebra live at " | append: s.venue -%}
+  {%- else -%}
+    {%- assign sz_name = "Spotted Zebra live at " | append: s.venue -%}
+  {%- endif -%}
+  {%- assign sz_city = s.city | default: "Seattle, WA" | split: "," | first | strip -%}
+  {%- assign sz_url = s.link | default: "https://spottedzebra.party/#shows" -%}
+  {%- unless sz_first %},{% endunless %}
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicEvent",
+    "name": {{ sz_name | jsonify }},
+    "startDate": "{{ sz_start | date: '%Y-%m-%dT%H:%M:%S%:z' }}",
+    {%- if s.end and s.end != "" %}
+    {%- assign sz_end = sz_d | append: " " | append: s.end | date: "%s" | plus: 0 -%}
+    {%- if sz_end < sz_start -%}{%- assign sz_end = sz_end | plus: 86400 -%}{%- endif %}
+    "endDate": "{{ sz_end | date: '%Y-%m-%dT%H:%M:%S%:z' }}",
+    {%- endif %}
+    {%- if s.doors and s.doors != "" %}
+    "doorTime": "{{ sz_d | append: ' ' | append: s.doors | date: '%Y-%m-%dT%H:%M:%S%:z' }}",
+    {%- endif %}
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": {{ s.venue | jsonify }},
+      "address": {
+        "@type": "PostalAddress",
+        {%- if s.address and s.address != "" %}
+        "streetAddress": {{ s.address | jsonify }},
+        {%- endif %}
+        "addressLocality": {{ sz_city | jsonify }},
+        "addressRegion": "WA",
+        "addressCountry": "US"
+      }
+    },
+    "performer": [
+      { "@type": "MusicGroup", "@id": "https://spottedzebra.party/#band", "name": "Spotted Zebra", "url": "https://spottedzebra.party/" }
+      {%- for w in s.with %},
+      { "@type": "MusicGroup", "name": {{ w | jsonify }} }
+      {%- endfor %}
+    ],
+    "image": {% if s.flyer and s.flyer != "" %}{{ s.flyer | absolute_url | jsonify }}{% else %}"https://spottedzebra.party/assets/img/og.jpg"{% endif %},
+    {%- if s.price and s.price != "" %}
+    {%- assign sz_price = s.price | split: "$" -%}
+    "offers": {
+      "@type": "Offer",
+      {%- if sz_price.size > 1 %}
+      "price": {{ sz_price[1] | split: " " | first | jsonify }},
+      {%- endif %}
+      "priceCurrency": "USD",
+      "url": {{ sz_url | jsonify }},
+      "availability": "https://schema.org/InStock"
+    },
+    {%- endif %}
+    "description": {{ "Spotted Zebra, a Seattle cover band, plays 80s, 90s, 2000s and modern hits live at " | append: s.venue | append: "." | jsonify }},
+    "url": {{ sz_url | jsonify }}
+  }
+  {%- assign sz_first = false -%}
+{%- endfor %}
+]
+</script>
+{%- endif %}

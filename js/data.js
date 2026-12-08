@@ -1,7 +1,7 @@
 /*
  * ─── EDIT ME ───────────────────────────────────────────────────────────
- * This is the only file you need to touch to keep the site up to date.
- * Add shows, change the set list, update links. No build step needed.
+ * Email, form and social links live here. No build step needed.
+ * Shows are in _data/shows.yml.
  * ───────────────────────────────────────────────────────────────────────
  */
 window.SZ = {
@@ -25,17 +25,8 @@ window.SZ = {
   },
 
   /*
-   * Upcoming shows. Past dates are hidden automatically.
-   * date: "YYYY-MM-DD"   time: like "9 PM" or "8:30 PM"   link: optional (tickets / event page)
-   * address: optional street address. Fill it in when you can: it helps the
-   * show appear in Google's event listings.
-   * Example:
-   * { date: "2026-11-14", time: "9 PM", venue: "The Some Bar", address: "123 Main St", city: "Seattle, WA", link: "" },
-   *
-   * Optional extras (a show with a flyer gets the big featured layout):
-   *   title: event name · with: other bands on the bill · doors: door time
-   *   end: end time · price: ticket line · flyer: image path (full size)
-   *   flyerSmall: smaller copy for the page (falls back to flyer)
+   * Shows now live in _data/shows.yml (one list, used for the show list, the
+   * pop-up and Google's event data). The homepage passes them in as SZ.shows.
    *
    * Pop-up: the next show that has both a flyer and a ticket link pops up
    * on the homepage (once per visit) with a "Buy tickets" button.
@@ -43,22 +34,4 @@ window.SZ = {
    * turn the pop-up off entirely.
    */
   popup: true,
-
-  shows: [
-    {
-      date: "2026-11-28",
-      time: "8 PM",
-      end: "11 PM",
-      doors: "7 PM",
-      title: "Second Serving Saturday",
-      venue: "Jules Maes Saloon",
-      address: "5919 Airport Way S",
-      city: "Seattle, WA",
-      with: ["Lark vs Owl", "Pink-182"],
-      price: "$10 advance · $15 at the door",
-      flyer: "/assets/shows/2026-11-28-second-serving-saturday.jpg",
-      flyerSmall: "/assets/shows/2026-11-28-second-serving-saturday-800.webp",
-      link: "https://tickets.venuepilot.com/e/spotted-zebra-pink-182-lark-v-owl-2026-11-28-jules-maes-seattle-acaacf",
-    },
-  ],
 };

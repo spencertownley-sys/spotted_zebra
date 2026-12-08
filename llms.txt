@@ -1,0 +1,43 @@
+---
+layout: null
+sitemap: false
+---
+# Spotted Zebra
+
+> Spotted Zebra is a five-piece party cover band from Seattle, Washington. They play classic rock, 80s hits, 90s rock and grunge, 2000s alternative and today's bangers, plus a few originals, for bars, private parties, weddings, corporate events and festivals across the greater Seattle area and the Pacific Northwest.
+
+## Book the band
+
+- [Booking form (Gig Builder)](https://spottedzebra.party/#book): date, crowd size, decades and song requests.
+- Email: contact@spottedzebra.party
+- [Press kit (EPK)](https://spottedzebra.party/press/): bio, quick facts, live videos, photos, logo.
+
+## Music
+
+- [Song list (The Jukebox)](https://spottedzebra.party/jukebox/): every song the band plays, by decade.
+- [Videos](https://spottedzebra.party/videos/): live clips.
+- [Photos](https://spottedzebra.party/photos/)
+{%- assign sz_today = site.time | date: "%Y-%m-%d" -%}
+{%- assign sz_shows = "" -%}
+{%- for s in site.data.shows -%}
+{%- assign sz_d = s.date | date: "%Y-%m-%d" -%}
+{%- if sz_d >= sz_today -%}
+{%- capture sz_line %}
+- {{ s.date | date: "%B %-d, %Y" }}, {{ s.time }}: {% if s.title %}{{ s.title }} at {% endif %}{{ s.venue }}, {{ s.city }}{% if s.link and s.link != "" %} ([tickets]({{ s.link }})){% endif %}{% endcapture -%}
+{%- assign sz_shows = sz_shows | append: sz_line -%}
+{%- endif -%}
+{%- endfor %}
+
+## Upcoming shows
+{% if sz_shows != "" %}{{ sz_shows }}{% else %}
+No public shows on the calendar right now. [Upcoming shows](https://spottedzebra.party/#shows) are listed on the homepage.{% endif %}
+
+## Blog
+{% for post in site.posts %}
+- [{{ post.title }}]({{ post.url | absolute_url }}){% endfor %}
+
+## Elsewhere
+
+- [Instagram](https://www.instagram.com/spottedzebramusic)
+- [Facebook](https://www.facebook.com/spottedzebramusic/)
+- [YouTube](https://www.youtube.com/@SpottedZebraMusic)

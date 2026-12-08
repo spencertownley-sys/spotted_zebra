@@ -19,13 +19,22 @@
   };
   toggle.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
   $$("#navMenu a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
-  addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+  addEventListener("keydown", (e) => {
+    if (e.key !== "Escape" || !nav.classList.contains("is-open")) return;
+    setMenu(false);
+    toggle.focus();
+  });
+  // Tabbing out of the open full-screen menu would land on links hidden behind it: close it instead.
+  nav.addEventListener("focusout", (e) => {
+    if (nav.classList.contains("is-open") && e.relatedTarget && !nav.contains(e.relatedTarget)) setMenu(false);
+  });
 
   /* ── Mailing list signup (emails the band through the booking form service) ── */
   $$("[data-signup]").forEach((f) => f.addEventListener("submit", async (e) => {
     e.preventDefault();
     const email = f.elements.email, msg = $(".signup__msg", f), btn = $("button", f);
-    if (!email.value.trim() || !email.checkValidity()) { msg.textContent = "That email doesn't look quite right."; email.focus(); return; }
+    if (!email.value.trim() || !email.checkValidity()) { msg.textContent = "That email doesn't look quite right."; email.setAttribute("aria-invalid", "true"); email.focus(); return; }
+    email.removeAttribute("aria-invalid");
     if (!SZ.formEndpoint) {
       location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Add me to the Spotted Zebra list") + "&body=" + encodeURIComponent(email.value);
       return;
@@ -86,6 +95,10 @@
     $(".lightbox__prev", box).addEventListener("click", () => show(i - 1));
     $(".lightbox__next", box).addEventListener("click", () => show(i + 1));
     box.addEventListener("click", (e) => { if (e.target === box) close(); });
+    // Keep keyboard focus inside the open viewer.
+    document.addEventListener("focusin", (e) => {
+      if (!box.hidden && !box.contains(e.target)) $(".lightbox__close", box).focus();
+    });
     addEventListener("keydown", (e) => {
       if (box.hidden) return;
       if (e.key === "Escape") close();

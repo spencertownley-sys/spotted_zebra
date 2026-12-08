@@ -50,6 +50,7 @@ layout: null
     ]
   }
   </script>
+  {% include shows-jsonld.html %}
 </head>
 <body>
   {% include nav.html %}
@@ -59,7 +60,7 @@ layout: null
     {%- assign hero_video = site.hero_video | strip %}
     <section class="hero{% if hero_video != "" %} hero--video{% endif %}" id="top">
       {%- if hero_video != "" %}
-      <video class="hero__video" autoplay muted loop playsinline preload="auto"{% if site.hero_poster != "" %} poster="{{ site.hero_poster }}"{% endif %} aria-hidden="true" tabindex="-1">
+      <video class="hero__video" muted loop playsinline preload="none"{% if site.hero_poster != "" %} poster="{{ site.hero_poster }}"{% endif %} aria-hidden="true" tabindex="-1">
         {%- if site.hero_video_small and site.hero_video_small != "" %}
         <source src="{{ site.hero_video_small }}" type="video/mp4" media="(max-width: 700px)">
         {%- endif %}
@@ -270,8 +271,8 @@ layout: null
             <label>Crowd size<input type="range" name="crowd" min="10" max="500" step="10" value="100"><output id="crowdOut">100 people</output></label>
           </div>
           <div class="row">
-            <label>Your name<input type="text" name="name" autocomplete="name" required></label>
-            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+            <label>Your name<input type="text" name="name" autocomplete="name" required aria-describedby="formError"></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required aria-describedby="formError"></label>
           </div>
           <label>Anything else?<textarea name="message" rows="3" placeholder="Venue, city, set length&hellip; Song requests? e.g. &ldquo;Sex on Fire&rdquo;, &ldquo;Zombie&rdquo;, &ldquo;Valerie&rdquo;"></textarea></label>
           <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
@@ -286,7 +287,7 @@ layout: null
 
         <div class="ticket" id="ticket" aria-hidden="true">
           <div class="ticket__main">
-            <img src="/assets/img/logo.png" alt="" width="64" height="64">
+            <img src="/assets/img/logo-160.png" alt="" width="64" height="64">
             <p class="ticket__admit">Admit everyone</p>
             <p class="ticket__band">Spotted Zebra</p>
             <p class="ticket__event" data-t="event">Your event</p>
@@ -301,11 +302,12 @@ layout: null
           <div class="ticket__stamp" aria-hidden="true">Sent</div>
         </div>
       </div>
-      <p class="book__direct">Prefer email? <a data-email href="mailto:contact@spottedzebra.party">contact@spottedzebra.party</a></p>
+      <p class="book__direct">Prefer email? <a data-email href="mailto:contact@spottedzebra.party">contact@spottedzebra.party</a> · <a href="/privacy/">How we handle your info</a></p>
     </section>
   </main>
 
   {% include footer.html %}
+  <script>window.SZ = window.SZ || {}; window.SZ.shows = {{ site.data.shows | jsonify }};</script>
   <script src="/js/main.js"></script>
   <script src="/js/player.js"></script>
 </body>

@@ -9,7 +9,7 @@ description: "A short playlist for the autumn equinox and the first cool evening
 
 - **"The Boys of Summer" by The Ataris.** A song about the end of the season, and it's one we play.
 - **"Times Like These" by Foo Fighters.** Reflective, but still a big singalong.
-- **"Dream Last Night" by John Mark Nelson.** A quieter pick for a mellow moment.
+- **"Everlong" by Foo Fighters.** A quieter start that builds into a big finish.
 
 ## Road-trip and sweater-weather songs
 

@@ -18,7 +18,7 @@ Once the grill is going and more people have arrived, pick up the pace a little.
 
 - **"Long Train Runnin'" by The Doobie Brothers.** Hard to sit still for this one.
 - **"Sweet Home Alabama" by Lynyrd Skynyrd.** Everyone knows the chorus, even people who say they don't.
-- **"Love Shack" by The B-52's.** If you want dancing on the patio, this gets it started.
+- **"Take Your Mama" by Scissor Sisters.** If you want dancing on the patio, this gets it started.
 
 ## Last-light songs
 
@@ -26,7 +26,7 @@ The sun's going down and the day is winding to an end. This is the time for song
 
 - **"We're an American Band" by Grand Funk Railroad.** A fitting one for the holiday.
 - **"Santeria" by Sublime.** Mellow but still has momentum.
-- **"Danger Zone" by Kenny Loggins.** Because someone will request it.
+- **"Keep Your Hands to Yourself" by The Georgia Satellites.** Because someone will request it.
 
 ## A few tips for the day
 
@@ -37,7 +37,7 @@ We have similar lists for [Memorial Day weekend](/blog/memorial-day-weekend-part
 ## FAQ
 
 **What's a good Labor Day song that isn't about work?**
-Plenty of party songs work: "Island in the Sun," "Love Shack" and "Santeria" all fit.
+Plenty of party songs work: "Island in the Sun," "Take Your Mama" and "Santeria" all fit.
 
 **How many songs should a cookout playlist have?**
 About 40 to 50 songs covers a few hours without repeats.

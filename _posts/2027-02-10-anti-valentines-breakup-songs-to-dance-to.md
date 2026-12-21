@@ -1,19 +1,19 @@
 ---
 title: "Anti-Valentine's Party Songs: Breakup Bangers You Can Dance To"
-description: "Breakup songs you can dance to for an anti-Valentine's or Galentine's party: \"abcdefu,\" \"Flowers,\" \"Go Your Own Way\" and more, from Seattle cover band Spotted Zebra."
+description: "Breakup songs you can dance to for an anti-Valentine's or Galentine's party: \"Hate to Say I Told You So,\" \"Flowers,\" \"Go Your Own Way\" and more, from Seattle cover band Spotted Zebra."
 ---
 
-The best breakup songs to dance to are the ones that sound like you're doing just fine, thanks: "abcdefu" by GAYLE, "Flowers" by Miley Cyrus, "Go Your Own Way" by Fleetwood Mac, "I Will Survive" (we play CAKE's version) and "I Knew You Were Trouble" by Taylor Swift. No crying in the corner. Just shouting the chorus with your friends.
+The best breakup songs to dance to are the ones that sound like you're doing just fine, thanks: "Hate to Say I Told You So" by The Hives, "Flowers" by Miley Cyrus, "Go Your Own Way" by Fleetwood Mac, "I Will Survive" (we play CAKE's version) and "Say It Ain't So" by Weezer. No crying in the corner. Just shouting the chorus with your friends.
 
 Valentine's Day isn't for everyone. Galentine's Day on February 13 and the anti-Valentine's party have become their own traditions, and honestly, they're more fun to play. Here's the list, all from [our set](/jukebox/).
 
 ## The kiss-offs
 
-**"abcdefu," GAYLE.** The angriest alphabet ever, and a chorus made for yelling along. [Watch us play it](https://www.youtube.com/watch?v=knw_B5gZYzk).
+**"Hate to Say I Told You So," The Hives.** A very satisfying "I told you so," played at full volume.
 
 **"Flowers," Miley Cyrus.** The calmest revenge song there is. She can buy herself flowers. So can you.
 
-**"I Knew You Were Trouble," Taylor Swift.** Everyone knows this one, including the people who say they don't.
+**"Say It Ain't So," Weezer.** A big, crunchy chorus made for shouting along.
 
 **"Go Your Own Way," Fleetwood Mac.** Written while the band was breaking up with each other, and you can hear it. Still one of the best breakup songs ever made.
 
@@ -35,7 +35,7 @@ Valentine's Day isn't for everyone. Galentine's Day on February 13 and the anti-
 
 ## Just for fun
 
-**"Tainted Love," Soft Cell.** We play it in the style of Imelda May's cover, slinky and a little dangerous.
+**"Only Happy When It Rains," Garbage.** For anyone who likes their mood swings loud.
 
 **"What's My Age Again?," blink-182.** For anyone who's been told to grow up.
 
@@ -45,14 +45,14 @@ Valentine's Day isn't for everyone. Galentine's Day on February 13 and the anti-
 
 - **Pick a date that isn't the 14th.** In 2027 that's Super Bowl Sunday, so Friday the 12th or Saturday the 13th is easier for everyone.
 - **Make it Galentine's.** It started as a joke on *Parks and Recreation*, and now it's a real thing. Invite your friends and skip the dates.
-- **Build to a big singalong.** End on "abcdefu" or "Flowers." Everyone will know the words.
+- **Build to a big singalong.** End on "Flowers" or "I Will Survive." Everyone will know the words.
 
 Prefer the romantic version? Here's our list of [love songs people actually dance to](/blog/love-songs-people-actually-dance-to/).
 
 ## FAQ
 
 **What are good breakup songs to dance to?**
-"abcdefu," "Flowers," "Go Your Own Way," "I Will Survive" and "I Knew You Were Trouble" are crowd favorites.
+"Hate to Say I Told You So," "Flowers," "Go Your Own Way," "I Will Survive" and "Say It Ain't So" are crowd favorites.
 
 **When is Galentine's Day?**
 February 13, the day before Valentine's Day.

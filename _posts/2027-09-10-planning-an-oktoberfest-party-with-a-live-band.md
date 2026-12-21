@@ -21,7 +21,7 @@ You don't need an elaborate menu. Pretzels, sausages and a few sides do the job.
 
 ## What we'd play
 
-You don't have to stick to German-style music, and honestly, most crowds don't want that. They want songs they can sing. A mix like "Love Shack," "Sweet Home Alabama" and "Take Your Mama" keeps people moving, and you can add a few slower songs between sets. You can see the full list on our [song list](/jukebox/).
+You don't have to stick to German-style music, and honestly, most crowds don't want that. They want songs they can sing. A mix like "Fight for Your Right," "Sweet Home Alabama" and "Take Your Mama" keeps people moving, and you can add a few slower songs between sets. You can see the full list on our [song list](/jukebox/).
 
 ## Structure the night
 

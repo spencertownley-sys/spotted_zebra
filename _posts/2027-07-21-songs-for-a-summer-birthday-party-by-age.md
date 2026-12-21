@@ -3,7 +3,7 @@ title: "Songs for a Summer Birthday Party, by Age Group"
 description: "Picking songs for a birthday party? Here are the songs that work for kids, teens, 30s and 40s, and 50s and up, drawn from the songs we play live."
 ---
 
-For a birthday party, **pick songs from the years the birthday person was a teenager.** Those songs bring back the strongest memories. If you're not sure, add a few songs that cross generations: **"Love Shack," "Party in the U.S.A.," "Sweet Home Alabama"** and **"About Damn Time."**
+For a birthday party, **pick songs from the years the birthday person was a teenager.** Those songs bring back the strongest memories. If you're not sure, add a few songs that cross generations: **"Should I Stay or Should I Go," "Party in the U.S.A.," "Sweet Home Alabama"** and **"Out of My League."**
 
 Here's a quick guide by age, all from our own set.
 
@@ -11,9 +11,9 @@ Here's a quick guide by age, all from our own set.
 
 These guests grew up on 2000s and 2010s pop and alternative.
 
-- **"I Knew You Were Trouble" – Taylor Swift**
+- **"Still into You" – Paramore**
 - **"Party in the U.S.A." – Miley Cyrus**
-- **"abcdefu" – GAYLE**
+- **"Out of My League" – Fitz and The Tantrums**
 - **"Flowers" – Miley Cyrus**
 - **"Red Wine Supernova" – Chappell Roan**
 
@@ -32,7 +32,7 @@ The 90s and 2000s are the sweet spot.
 Late 80s and 90s rock, plus the classics.
 
 - **"Enter Sandman" – Metallica** ([the story](/blog/behind-the-song-enter-sandman-metallica/))
-- **"Love Shack" – The B-52's**
+- **"Keep Your Hands to Yourself" – The Georgia Satellites**
 - **"Panama" – Van Halen**
 - **"Mary Jane's Last Dance" – Tom Petty**
 - **"Come Out and Play" – The Offspring**
@@ -49,9 +49,9 @@ The 70s and early 80s.
 
 ## Songs that work for everyone
 
-- **"Love Shack"**
-- **"About Damn Time"**
-- **"Murder on the Dancefloor"**
+- **"Should I Stay or Should I Go"**
+- **"Valerie"**
+- **"Out of My League"**
 
 See our full list on the [Jukebox page](/jukebox/), or read our [milestone birthday guide](/blog/milestone-birthday-party-with-a-live-band/) and [party songs for a 40th or 50th](/blog/party-songs-for-a-40th-or-50th-birthday/).
 

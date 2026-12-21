@@ -27,7 +27,7 @@ When everyone's awake and ready to belt:
 
 - **"Sweet Home Alabama" – Lynyrd Skynyrd**
 - **"You Shook Me All Night Long" – AC/DC**
-- **"Love Shack" – The B-52's** ([the story](/blog/behind-the-song-love-shack-the-b-52s/))
+- **"Should I Stay or Should I Go" – The Clash**
 - **"Party in the U.S.A." – Miley Cyrus**
 
 ## The wind-down
@@ -35,7 +35,7 @@ When everyone's awake and ready to belt:
 For a sunset drive home:
 
 - **"Santeria" – Sublime**
-- **"Black Horse and the Cherry Tree" – KT Tunstall**
+- **"Sunday Morning" – No Doubt**
 - **"The Boys of Summer" – The Ataris**
 
 You can see the full list on our [Jukebox page](/jukebox/).

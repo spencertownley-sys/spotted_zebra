@@ -9,7 +9,7 @@ description: "Songs that have filled homecoming dances from the 80s to now, plus
 
 - **"Don't Change" by INXS.** A slow-build song with a big chorus.
 - **"I Ran (So Far Away)" by A Flock of Seagulls.** Unmistakable from the first notes.
-- **"Tainted Love" by Soft Cell.** We covered its history in [a recent post](/blog/behind-the-song-tainted-love/).
+- **"Keep Your Hands to Yourself" by The Georgia Satellites.** A fast, shout-along one for the floor.
 
 More in our guide to [80s songs that always fill the dance floor](/blog/80s-songs-that-always-fill-the-dance-floor/).
 
@@ -23,7 +23,7 @@ See also [90s songs that always fill the dance floor](/blog/90s-songs-that-alway
 
 ## The 2000s
 
-- **"Murder on the Dancefloor" by Sophie Ellis-Bextor.** Fits the theme perfectly.
+- **"Somebody Told Me" by The Killers.** A fast one that gets a dance floor going.
 - **"Are You Gonna Be My Girl" by Jet.** High energy from the first beat.
 - **"Valerie" by Mark Ronson featuring Amy Winehouse.** Great with a band.
 
@@ -32,7 +32,7 @@ More in [2000s songs that fill the dance floor](/blog/2000s-songs-that-fill-the-
 ## Today
 
 - **"Flowers" by Miley Cyrus.**
-- **"About Damn Time" by Lizzo.**
+- **"Still into You" by Paramore.**
 - **"Red Wine Supernova" by Chappell Roan.**
 
 ## Tips for organizers

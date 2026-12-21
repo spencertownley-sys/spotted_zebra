@@ -7,7 +7,7 @@ description: "Seafair Weekend means jets over Lake Washington. Here are the song
 
 ## The obvious pick
 
-"Danger Zone" was written for the 1986 movie Top Gun, and people have been air-guitaring it at jets ever since. We've written about [how that song came together](/blog/behind-the-song-danger-zone-kenny-loggins/), and it's on our setlist. At a Seafair party it works almost too well.
+"Danger Zone" was written for the 1986 movie Top Gun, and people have been air-guitaring it at jets ever since. At a Seafair party it works almost too well.
 
 ## Songs that fit the speed
 

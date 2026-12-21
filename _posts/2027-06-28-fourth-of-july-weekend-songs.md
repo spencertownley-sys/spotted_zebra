@@ -23,8 +23,8 @@ For a Fourth of July party, the songs that work best are **American-themed class
 
 When the sun goes down and the fireworks are done:
 
-- **"Love Shack" – The B-52's**
-- **"About Damn Time" – Lizzo**
+- **"Should I Stay or Should I Go" – The Clash**
+- **"Out of My League" – Fitz and The Tantrums**
 - **"You Shook Me All Night Long" – AC/DC**
 
 ## Plan your party

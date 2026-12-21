@@ -20,7 +20,7 @@ Before kickoff, people are grabbing food and arguing about the spread. Keep the 
 
 5. **"Seven Nation Army."** The riff that's been chanted in stadiums all over the world. We play it as a mashup with "Sweet Dreams," which somehow makes it even better.
 6. **"Enter Sandman," Metallica.** Famous as Mariano Rivera's entrance song. It still works as a walkout.
-7. **"Danger Zone," Kenny Loggins.** It's not a football song. Play it anyway.
+7. **"Song 2," Blur.** The "woo-hoo" belongs in a stadium. Play it loud.
 8. **"Panama," Van Halen.** For the big play nobody saw coming.
 
 ## Halftime: the dance break
@@ -28,7 +28,7 @@ Before kickoff, people are grabbing food and arguing about the spread. Keep the 
 Halftime is the one time during the game when people actually want to move.
 
 9. **"Party in the U.S.A.," Miley Cyrus.** The singalong for every age group.
-10. **"About Damn Time," Lizzo.** Feels good, sounds good.
+10. **"Somebody Told Me," The Killers.** A driving beat made for a dance break.
 11. **"(You Gotta) Fight for Your Right (To Party!)," Beastie Boys.** [Watch us play it](https://www.youtube.com/watch?v=lEYze4neGn4).
 12. **"You Shook Me All Night Long," AC/DC.** The most reliable song in rock. [Here's our version](https://www.youtube.com/watch?v=s-XQlZWeMeM).
 

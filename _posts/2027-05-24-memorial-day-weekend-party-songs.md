@@ -20,16 +20,16 @@ When people are eating and talking, keep it mid-tempo:
 - **"Santeria" – Sublime**
 - **"Long Train Runnin'" – The Doobie Brothers**
 - **"Mary Jane's Last Dance" – Tom Petty**
-- **"Black Horse and the Cherry Tree" – KT Tunstall**
+- **"Go Your Own Way" – Fleetwood Mac**
 
 ## When it's time to dance
 
 After dinner, bring the energy up:
 
 - **"Sweet Home Alabama" – Lynyrd Skynyrd** ([read the story](/blog/behind-the-song-sweet-home-alabama-lynyrd-skynyrd/))
-- **"Love Shack" – The B-52's**
+- **"Should I Stay or Should I Go" – The Clash**
 - **"Party in the U.S.A." – Miley Cyrus**
-- **"About Damn Time" – Lizzo**
+- **"Out of My League" – Fitz and The Tantrums**
 
 See the whole list on our [Jukebox page](/jukebox/).
 

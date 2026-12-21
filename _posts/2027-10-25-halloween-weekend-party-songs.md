@@ -10,9 +10,9 @@ Halloween is on a Sunday this year, so the party happens all weekend. **Friday t
 People are showing off outfits and meeting each other. Start with songs that get a smile:
 
 - "Come Out and Play" by The Offspring
-- "Love Shack" by The B-52's
-- "Tainted Love" (the Imelda May version of Soft Cell's song)
-- "Danger Zone" by Kenny Loggins, which you can read about [here](/blog/behind-the-song-danger-zone-kenny-loggins/)
+- "Take Your Mama" by Scissor Sisters
+- "Killing in the Name" by Rage Against the Machine
+- "Keep Your Hands to Yourself" by The Georgia Satellites
 
 ## Saturday: the main event
 

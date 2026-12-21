@@ -50,7 +50,7 @@ For more on backyard-style shows, see our [backyard concert guide](/blog/plannin
 
 ## Step 5: Pick songs for all ages
 
-A block party crowd is grandparents to toddlers. Songs everyone knows work best. From our set: "Crazy Little Thing Called Love," "Love Shack," "Island in the Sun," "Sweet Home Alabama" and "Party in the U.S.A." are all easy wins. The full list is on our [Jukebox page](/jukebox/).
+A block party crowd is grandparents to toddlers. Songs everyone knows work best. From our set: "Crazy Little Thing Called Love," "Keep Your Hands to Yourself," "Island in the Sun," "Sweet Home Alabama" and "Party in the U.S.A." are all easy wins. The full list is on our [Jukebox page](/jukebox/).
 
 ## FAQ
 

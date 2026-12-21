@@ -13,15 +13,15 @@ Nobody wants to dance yet, and that's fine. You want songs everyone knows that d
 
 - "Island in the Sun," Weezer
 - "Valerie," Mark Ronson and Amy Winehouse
-- "Black Horse and the Cherry Tree," KT Tunstall
-- "Crazy," Gnarls Barkley
+- "Take Your Mama," Scissor Sisters
+- "Out of My League," Fitz and The Tantrums
 - "Sex and Candy," Marcy Playground
 
 ## 9 to 10 PM: get the first few people up
 
 This is where you find out who your dancers are. Go a little faster and a little louder.
 
-- "Love Shack," The B-52's
+- "Everybody Wants You," Billy Squier
 - "One Way or Another," Blondie
 - "Just What I Needed," The Cars
 - "Should I Stay or Should I Go," The Clash

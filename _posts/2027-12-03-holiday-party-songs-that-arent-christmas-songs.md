@@ -9,11 +9,11 @@ We play holiday parties every year, and we can learn any holiday song if you wan
 
 ## The songs that do that
 
-Start with something warm and silly. **"Love Shack"** by the B-52s has a built-in party in the title, and it works for every age in the room. Follow it with **"Dancing with Myself"** by Billy Idol, which gets people moving even if they came in with a drink and a plan to stand near the snacks.
+Start with something warm and silly. **"Take Your Mama"** by Scissor Sisters is built for a party, and it works for every age in the room. Follow it with **"Dancing with Myself"** by Billy Idol, which gets people moving even if they came in with a drink and a plan to stand near the snacks.
 
-Then turn up the singing. **"Valerie"** and **"Sweet Home Alabama"** are almost impossible to stand still for, and **"Murder on the Dancefloor"** does what the title says.
+Then turn up the singing. **"Valerie"** and **"Sweet Home Alabama"** are almost impossible to stand still for, and **"Party in the U.S.A."** gets the whole room singing.
 
-For the younger crowd, **"Flowers"** and **"About Damn Time"** feel like the 2020s without being dated yet. And **"Flagpole Sitta"** by Harvey Danger is a Seattle band, so it's a good one to shout together. We wrote about that one in our [behind the song post](/blog/behind-the-song-flagpole-sitta-harvey-danger/).
+For the younger crowd, **"Flowers"** and **"Still into You"** feel like the 2020s without being dated yet. And **"Flagpole Sitta"** by Harvey Danger is a Seattle band, so it's a good one to shout together. We wrote about that one in our [behind the song post](/blog/behind-the-song-flagpole-sitta-harvey-danger/).
 
 ## How to mix it in
 

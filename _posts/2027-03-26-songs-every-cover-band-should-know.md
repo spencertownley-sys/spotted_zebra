@@ -28,10 +28,10 @@ Every song on this list:
 ## The 80s
 
 7. **"You Shook Me All Night Long," AC/DC.** The most dependable bar song there is. [Watch us play it](https://www.youtube.com/watch?v=s-XQlZWeMeM).
-8. **"Love Shack," The B-52's.** Pure fun, if your singers can handle the back-and-forth.
+8. **"Keep Your Hands to Yourself," The Georgia Satellites.** A barroom stomp, and the crowd sings along.
 9. **"Panama," Van Halen.** A workout for the guitarist, and worth it.
 10. **"Dancing with Myself," Generation X.** Fast, simple and a crowd-pleaser.
-11. **"Tainted Love," Soft Cell.** Everyone knows it. Try a twist on it, like the Imelda May version we play.
+11. **"(You Gotta) Fight for Your Right (To Party!)," Beastie Boys.** The crowd shouts the chorus for you. [Watch us play it](https://www.youtube.com/watch?v=lEYze4neGn4).
 
 ## The 90s
 
@@ -46,14 +46,14 @@ Every song on this list:
 17. **"Sex on Fire," Kings of Leon.** The chorus does the work for you. Here's [the story behind it](/blog/behind-the-song-sex-on-fire-kings-of-leon/).
 18. **"Valerie," Mark Ronson and Amy Winehouse.** A dance floor filler for every age.
 19. **"Are You Gonna Be My Girl," Jet.** Easy energy. [Watch us play it](https://www.youtube.com/watch?v=RVlfVm-uO_o).
-20. **"Crazy," Gnarls Barkley.** A great change of pace.
+20. **"Somebody Told Me," The Killers.** A driving beat and a big chorus.
 21. **"Lonely Boy," The Black Keys.** That riff.
 
 ## Today's hits
 
-22. **"abcdefu," GAYLE.** Younger crowds go wild for it. [Watch us play it](https://www.youtube.com/watch?v=knw_B5gZYzk).
+22. **"Still into You," Paramore.** A bright, catchy chorus that younger crowds know.
 23. **"Flowers," Miley Cyrus.** Everyone knows it.
-24. **"About Damn Time," Lizzo.** A groove that brings people to the dance floor.
+24. **"Out of My League," Fitz and The Tantrums.** An upbeat song that brings people to the dance floor.
 25. **"Too Sweet," Hozier.** A newer song with a classic feel.
 
 ## Tips for building a set

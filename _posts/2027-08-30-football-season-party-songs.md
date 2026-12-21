@@ -15,7 +15,7 @@ When something exciting happens, you want a song that matches. "Seven Nation Arm
 
 ## Halftime and after
 
-Halftime is for singing. "Love Shack," "Just a Girl" and "Zombie" are good for it. After the game, whether the team won or lost, a loud rock song helps. Winning teams get "We're an American Band" by Grand Funk Railroad. Losing teams get "Should I Stay or Should I Go" by The Clash.
+Halftime is for singing. "Sweet Home Alabama," "Just a Girl" and "Zombie" are good for it. After the game, whether the team won or lost, a loud rock song helps. Winning teams get "We're an American Band" by Grand Funk Railroad. Losing teams get "Should I Stay or Should I Go" by The Clash.
 
 ## Hosting a watch party with a band
 

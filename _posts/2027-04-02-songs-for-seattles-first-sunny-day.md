@@ -27,7 +27,7 @@ That day needs a soundtrack. Here are the songs we'd play for it, all pulled fro
 
 **"Sweet Home Alabama" – Lynyrd Skynyrd.** Wrong state, right mood. The first three notes get a reaction every time.
 
-**"About Damn Time" – Lizzo.** The title says how most Seattleites feel about the sun by April.
+**"Out of My League" – Fitz and The Tantrums.** Upbeat and catchy, the kind of song that goes with an open window.
 
 **"Flowers" – Miley Cyrus.** A good one for the people who came out mainly to dance.
 
@@ -43,7 +43,7 @@ A sunny weekend is a good excuse to throw something bigger than a barbecue. If y
 There's no fixed date. Warm, dry days usually start showing up in April and May, and summer in Seattle usually means July through September.
 
 **What are good songs for a spring party?**
-Upbeat songs people already know: "Island in the Sun," "Long Train Runnin'," "Sweet Home Alabama" and "About Damn Time" are all safe bets.
+Upbeat songs people already know: "Island in the Sun," "Long Train Runnin'," "Sweet Home Alabama" and "Out of My League" are all safe bets.
 
 **Can Spotted Zebra play an outdoor party?**
 Yes. We need about 12 × 16 feet of flat ground, power and some cover in case of rain. [Send us your date](/#book).

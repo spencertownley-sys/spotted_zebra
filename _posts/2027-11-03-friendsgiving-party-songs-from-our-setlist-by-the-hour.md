@@ -9,7 +9,7 @@ description: "A four-hour Friendsgiving playlist built from songs Spotted Zebra 
 
 Everyone is holding a casserole and looking for somewhere to put it. You want music that fills the room without competing with hello.
 
-- "Black Horse and the Cherry Tree" by KT Tunstall
+- "Birthday" by The Beatles
 - "Valerie" by Mark Ronson and Amy Winehouse
 - "American Girl" by Tom Petty
 - "Just What I Needed" by The Cars
@@ -26,9 +26,9 @@ Pick songs people know well enough to ignore. Mid-tempo and warm works best, and
 
 This is the turn. Somebody always starts dancing in the kitchen first.
 
-- "Love Shack" by The B-52s
+- "Take Your Mama" by Scissor Sisters
 - "Party in the U.S.A." by Miley Cyrus
-- "About Damn Time" by Lizzo
+- "Still into You" by Paramore
 - "Flowers" by Miley Cyrus
 
 ## Hour four: the singalong

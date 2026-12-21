@@ -7,7 +7,7 @@ description: "A winter solstice playlist for the longest night of the year in Se
 
 ## Songs for the dark
 
-Start with the ones that sound like night. **"Sweet Dreams"** by Eurythmics is practically a mood on its own. **"Dream Last Night"** and **"Black Horse and the Cherry Tree"** keep it low and moody. We wrote about [the story behind "Black Horse and the Cherry Tree"](/blog/behind-the-song-black-horse-and-the-cherry-tree-kt-tunstall/) back in June.
+Start with the ones that sound like night. **"Sweet Dreams"** by Eurythmics is practically a mood on its own. **"Everlong"** and **"Mary Jane's Last Dance"** keep it low and moody. We wrote about [the story behind "Mary Jane's Last Dance"](/blog/behind-the-song-mary-janes-last-dance-tom-petty/) back in July.
 
 If you want something heavier, **"Enter Sandman"** by Metallica is a lullaby gone wrong. Here's the [story behind that one](/blog/behind-the-song-enter-sandman-metallica/). **"Mary Jane's Last Dance"** is a good slow burn after it.
 

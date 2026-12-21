@@ -1,6 +1,6 @@
 ---
 title: "Spooky Songs for a Halloween Party From Our Setlist"
-description: "Songs from our cover band setlist that fit a Halloween party, from Metallica's \"Enter Sandman\" to \"Zombie\" by The Cranberries and \"Tainted Love.\""
+description: "Songs from our cover band setlist that fit a Halloween party, from Metallica's \"Enter Sandman\" to \"Zombie\" by The Cranberries and \"Killing in the Name.\""
 ---
 
 Halloween parties don't need a playlist of novelty songs. **A handful of real songs with a dark edge will do more for the room than a monster mash.** Here are the ones from our setlist that fit the mood, and why they work.
@@ -11,7 +11,7 @@ Halloween parties don't need a playlist of novelty songs. **A handful of real so
 
 **"Zombie" by The Cranberries.** The title helps, but it's really a protest song. It's still a great one for a costume crowd, and it builds in a way that gets people shouting the chorus. Read the [story behind it](/blog/behind-the-song-zombie-cranberries/).
 
-**"Tainted Love."** We play the Imelda May version of the Soft Cell song. It has a slinky, creeping feel that suits a dim room full of capes.
+**"Killing in the Name" by Rage Against the Machine.** It starts slow and menacing, then explodes. It suits a dim room full of capes.
 
 ## The sneaky ones
 
@@ -19,7 +19,7 @@ Halloween parties don't need a playlist of novelty songs. **A handful of real so
 
 **"Sex on Fire" by Kings of Leon.** Dark, moody and good for the late part of the night when the costume contest is over and people want to dance.
 
-**"Black Horse and the Cherry Tree" by KT Tunstall.** It has a stomping, haunted-sounding start that works better in October than you'd think.
+**"Machinehead" by Bush.** It has a heavy, prowling start that works better in October than you'd think.
 
 ## How to pace it
 

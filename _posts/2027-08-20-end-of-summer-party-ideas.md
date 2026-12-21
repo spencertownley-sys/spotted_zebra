@@ -15,7 +15,7 @@ Late August evenings are beautiful, but they get cool fast. Start in the afterno
 
 ## Songs that say summer's ending
 
-You want songs that feel like a goodbye without being sad. "Island in the Sun" by Weezer is a classic late-summer pick, and so is "The Boys of Summer" by The Ataris. "Fly Away" by Lenny Kravitz is good for the end of a set. "Love Shack" by The B-52's brings the crowd back together.
+You want songs that feel like a goodbye without being sad. "Island in the Sun" by Weezer is a classic late-summer pick, and so is "The Boys of Summer" by The Ataris. "Fly Away" by Lenny Kravitz is good for the end of a set. "Sweet Home Alabama" brings the crowd back together.
 
 For one more road trip feeling, check our [summer road trip songs](/blog/summer-road-trip-songs/).
 

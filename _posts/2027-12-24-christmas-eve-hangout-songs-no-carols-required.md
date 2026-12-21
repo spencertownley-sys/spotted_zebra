@@ -9,7 +9,7 @@ Here's a mellow list from our own setlist. These are songs we love to play, and 
 
 ## For the first hour
 
-When people are arriving, you want music that fills the room without taking it over. **"Island in the Sun"** by Weezer is easygoing and bright. **"Times Like These"** by the Foo Fighters has a big, hopeful sound, and **"Fly Away"** by Lenny Kravitz makes everybody look up and smile. **"Black Horse and the Cherry Tree"** is a good one for sitting by the tree. We wrote a post about [where that song came from](/blog/behind-the-song-black-horse-and-the-cherry-tree-kt-tunstall/).
+When people are arriving, you want music that fills the room without taking it over. **"Island in the Sun"** by Weezer is easygoing and bright. **"Times Like These"** by the Foo Fighters has a big, hopeful sound, and **"Fly Away"** by Lenny Kravitz makes everybody look up and smile. **"Mary Jane's Last Dance"** is a good one for sitting by the tree. We wrote a post about [where that song came from](/blog/behind-the-song-mary-janes-last-dance-tom-petty/).
 
 ## For when dinner's over
 

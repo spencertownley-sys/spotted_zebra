@@ -9,9 +9,9 @@ We already wrote an [hour-by-hour New Year's Eve playlist](/blog/new-years-eve-p
 
 ## The last hour: build it up
 
-At 11 p.m. you want people on their feet. **"Love Shack"** and **"Party in the U.S.A."** get everyone in the room moving, even the people who say they don't dance. **"Flagpole Sitta"** and **"Come Out and Play"** bring the speed up, and **"Valerie"** gives you a singalong that works for any age.
+At 11 p.m. you want people on their feet. **"Take Your Mama"** and **"Party in the U.S.A."** get everyone in the room moving, even the people who say they don't dance. **"Flagpole Sitta"** and **"Come Out and Play"** bring the speed up, and **"Valerie"** gives you a singalong that works for any age.
 
-By 11:30, go bigger. **"Sex on Fire"** and **"About Damn Time"** are loud, and **"Flowers"** is the one everybody sings the chorus to.
+By 11:30, go bigger. **"Sex on Fire"** and **"Still into You"** are loud, and **"Flowers"** is the one everybody sings the chorus to.
 
 ## The countdown
 
@@ -21,7 +21,7 @@ If you're booking a band for the night, our [planning guide for a New Year's Eve
 
 ## After midnight
 
-You don't want the party to end the moment the ball drops. Keep it going with a few songs that feel like a celebration: **"Dancing with Myself,"** **"Murder on the Dancefloor"** and, if the night calls for it, **"Stay."** We have a story about that one in our [behind the song post](/blog/behind-the-song-stay-the-kid-laroi-justin-bieber/).
+You don't want the party to end the moment the ball drops. Keep it going with a few songs that feel like a celebration: **"Dancing with Myself,"** **"Somebody Told Me"** and, if the night calls for it, **"Fight for Your Right."** We have a story about that one in our [behind the song post](/blog/behind-the-song-fight-for-your-right-beastie-boys/).
 
 For more on keeping a party moving, read [how to keep guests dancing at your party](/blog/how-to-keep-guests-dancing-at-your-party/).
 

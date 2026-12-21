@@ -1,9 +1,9 @@
 ---
 title: "Love Songs People Actually Dance To"
-description: "Upbeat love songs for a Valentine's Day party, from \"Crazy Little Thing Called Love\" to \"Love Shack\" and \"Too Sweet.\" No slow ballads, picked by Seattle cover band Spotted Zebra."
+description: "Upbeat love songs for a Valentine's Day party, from \"Crazy Little Thing Called Love\" to \"Still into You\" and \"Too Sweet.\" No slow ballads, picked by Seattle cover band Spotted Zebra."
 ---
 
-The best love songs for a Valentine's party are the fast ones: "Crazy Little Thing Called Love," "Love Shack," "I Want You to Want Me," "Just What I Needed" and "Are You Gonna Be My Girl." They're romantic enough for the occasion and upbeat enough that people actually get up and dance.
+The best love songs for a Valentine's party are the fast ones: "Crazy Little Thing Called Love," "Everybody Wants You," "I Want You to Want Me," "Just What I Needed" and "Are You Gonna Be My Girl." They're romantic enough for the occasion and upbeat enough that people actually get up and dance.
 
 Slow songs have their place. It's just not the middle of a party. Put on a ballad and half the room heads for the bar. Here's what we play instead, all from [our set](/jukebox/).
 
@@ -13,7 +13,7 @@ And a heads-up for 2027: Valentine's Day falls on Super Bowl Sunday. If you're t
 
 **"Crazy Little Thing Called Love," Queen.** Freddie Mercury doing rockabilly. It's short, it bounces and everyone sings the "ready, Freddie" part.
 
-**"Love Shack," The B-52's.** The ultimate party love song. Nobody can resist shouting "tin roof, rusted!"
+**"Everybody Wants You," Billy Squier.** A swaggering rock song about being wanted. Upbeat and easy to dance to.
 
 **"I Want You to Want Me," Cheap Trick.** We play the live version, the one from *At Budokan*, because the crowd energy is half the fun.
 
@@ -35,17 +35,17 @@ And a heads-up for 2027: Valentine's Day falls on Super Bowl Sunday. If you're t
 
 **"Too Sweet," Hozier.** A love song about two people who are completely wrong for each other. It works.
 
-**"Stay," The Kid LAROI and Justin Bieber.** Short, fast and pleading. [Here's our version](https://www.youtube.com/watch?v=3sN1RoTRcy4).
+**"Still into You," Paramore.** A bright, upbeat love song that's hard not to sing along to.
 
 **"BLOW," Ed Sheeran, Chris Stapleton and Bruno Mars.** A loud, swaggering rock song about falling hard for someone. [Watch us play it](https://www.youtube.com/watch?v=WZGlTMmjfzo).
 
 ## One slow song, if you must
 
-If the night needs one slow dance, put it near the end, when couples are ready for it. Then go straight back to something fast. "Love Shack" is a good way out.
+If the night needs one slow dance, put it near the end, when couples are ready for it. Then go straight back to something fast. "Everybody Wants You" is a good way out.
 
 ## How to build the night
 
-- **Start with the classics.** Every age group knows Queen and The B-52's.
+- **Start with the classics.** Every age group knows Queen and The Cars.
 - **Mix in the newer songs once people are dancing.** They'll already be loose.
 - **Save one big singalong for last.** "Crazy Little Thing Called Love" is short enough to end on a high.
 
@@ -54,7 +54,7 @@ Planning something for the single crowd instead? Our breakup bangers list goes u
 ## FAQ
 
 **What are good upbeat love songs for a party?**
-"Crazy Little Thing Called Love," "Love Shack," "I Want You to Want Me," "Just What I Needed" and "Are You Gonna Be My Girl" all work well.
+"Crazy Little Thing Called Love," "Everybody Wants You," "I Want You to Want Me," "Just What I Needed" and "Are You Gonna Be My Girl" all work well.
 
 **Should you play slow songs at a Valentine's party?**
 One or two, near the end. Too many and the dance floor empties.

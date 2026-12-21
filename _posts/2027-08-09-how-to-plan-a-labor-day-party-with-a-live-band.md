@@ -31,7 +31,7 @@ September in Seattle can be sunny or soggy. A tent or a garage keeps everyone dr
 We prefer to use ours, and we can bring our own if needed.
 
 **What's a good opening song for a Labor Day party?**
-Something familiar and mid-tempo. "Love Shack" by The B-52's never fails.
+Something familiar and mid-tempo. "Sweet Home Alabama" by Lynyrd Skynyrd never fails.
 
 **Can you play outdoors?**
 Yes, with power and a covered space for the gear.

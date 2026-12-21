@@ -7,7 +7,7 @@ description: "A short list of songs from our own setlist that suit a Labor Day w
 
 ## To get people going
 
-- **"Love Shack" by The B-52's.** A summer party song through and through, and the one that tends to get strangers dancing. We wrote about [how it came together](/blog/behind-the-song-love-shack-the-b-52s/).
+- **"Should I Stay or Should I Go" by The Clash.** Loud, fast and easy to shout along to.
 - **"Sweet Home Alabama" by Lynyrd Skynyrd.** Everyone knows the opening, and nearly everyone yells the line about Alabama.
 - **"Long Train Runnin'" by The Doobie Brothers.** The groove just keeps going.
 
@@ -15,7 +15,7 @@ description: "A short list of songs from our own setlist that suit a Labor Day w
 
 - **"American Girl" by Tom Petty and the Heartbreakers.** Good with a drink in hand.
 - **"Island in the Sun" by Weezer.** Slow, sunny, easy to sway to.
-- **"Danger Zone" by Kenny Loggins.** Say what you will, it works.
+- **"Panama" by Van Halen.** A loud, fast pick for the middle of the night.
 
 ## For the last song
 

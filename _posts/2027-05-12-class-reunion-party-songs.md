@@ -3,7 +3,7 @@ title: "Class Reunion Party Songs by Decade"
 description: "Planning a class reunion? Here are the songs that take people back to high school, from the 70s to the 2000s, plus how to pick music when your class spans a few years."
 ---
 
-For a class reunion, **play the songs from the years your class was in high school, plus a few from just before and after.** If your class graduated in the 80s, that's **"Dancing with Myself," "Just What I Needed," "Danger Zone" and "I Ran."** For the 90s, it's **"Just a Girl," "Flagpole Sitta" and "Zombie."** For the 2000s, it's **"Sex on Fire," "Island in the Sun" and "What's My Age Again?"**
+For a class reunion, **play the songs from the years your class was in high school, plus a few from just before and after.** If your class graduated in the 80s, that's **"Dancing with Myself," "Just What I Needed," "Should I Stay or Should I Go" and "I Ran."** For the 90s, it's **"Just a Girl," "Flagpole Sitta" and "Zombie."** For the 2000s, it's **"Sex on Fire," "Island in the Sun" and "What's My Age Again?"**
 
 Here's the longer list, all from our live set.
 
@@ -14,12 +14,12 @@ If your reunion is for the classes of 1975 to 1985:
 - **"Go Your Own Way" – Fleetwood Mac**
 - **"Just What I Needed" – The Cars**
 - **"Crazy Little Thing Called Love" – Queen**
-- **"Dancing with Myself" – Billy Idol**
-- **"Danger Zone" – Kenny Loggins**
+- **"Dancing with Myself" – Generation X**
+- **"Should I Stay or Should I Go" – The Clash**
 
 ## The late 80s and early 90s
 
-- **"Love Shack" – The B-52's**
+- **"Keep Your Hands to Yourself" – The Georgia Satellites**
 - **"I Ran (So Far Away)" – A Flock of Seagulls**
 - **"Panama" – Van Halen**
 - **"Enter Sandman" – Metallica**
@@ -39,7 +39,7 @@ If your reunion is for the classes of 1975 to 1985:
 - **"Island in the Sun" – Weezer**
 - **"What's My Age Again?" – blink-182**
 - **"Are You Gonna Be My Girl" – Jet**
-- **"Murder on the Dancefloor" – Sophie Ellis-Bextor**
+- **"Somebody Told Me" – The Killers**
 
 You can hear many of these on our [Jukebox page](/jukebox/).
 

@@ -3,7 +3,7 @@ title: "Songs Moms Love to Dance To (for Mother's Day and Beyond)"
 description: "A Mother's Day party playlist of songs moms love to dance to, from Fleetwood Mac and Tom Petty to Blondie, the Cranberries and Lizzo, all from our live set."
 ---
 
-If you're planning a Mother's Day party (it's **Sunday, May 9, 2027**), the safest dance songs are the ones moms already know by heart: **"Go Your Own Way," "American Girl," "One Way or Another," "Just a Girl," "Love Shack"** and **"About Damn Time."** All of them are in our live set.
+If you're planning a Mother's Day party (it's **Sunday, May 9, 2027**), the safest dance songs are the ones moms already know by heart: **"Go Your Own Way," "American Girl," "One Way or Another," "Just a Girl," "Sweet Home Alabama"** and **"Still into You."** All of them are in our live set.
 
 A quick note: this is a list for moms who like to dance. Moms who prefer to sit and sing along will be happy too.
 
@@ -15,7 +15,7 @@ A quick note: this is a list for moms who like to dance. Moms who prefer to sit 
 
 **"Crazy Little Thing Called Love" – Queen.** Fun, short and easy to dance to.
 
-**"Love Shack" – The B-52's.** The "tin roof, rusted" call-and-response is tailor-made for a party.
+**"Sweet Home Alabama" – Lynyrd Skynyrd.** A sing-along that crosses generations.
 
 ## The 80s and 90s
 
@@ -29,7 +29,7 @@ A quick note: this is a list for moms who like to dance. Moms who prefer to sit 
 
 ## The ones that get everyone up
 
-**"About Damn Time" – Lizzo.** Moms and daughters can both sing this one.
+**"Still into You" – Paramore.** Bright, upbeat and easy to sing along to.
 
 **"Party in the U.S.A." – Miley Cyrus.** A multi-generation hit.
 
@@ -44,7 +44,7 @@ A live band for a Mother's Day brunch or backyard party is a gift that doesn't g
 ## FAQ
 
 **What songs do moms like to dance to?**
-Songs from the 70s through the 2000s that they already know, like "Go Your Own Way," "American Girl," "Love Shack" and "Just a Girl."
+Songs from the 70s through the 2000s that they already know, like "Go Your Own Way," "American Girl," "Sweet Home Alabama" and "Just a Girl."
 
 **When is Mother's Day in 2027?**
 Sunday, May 9.

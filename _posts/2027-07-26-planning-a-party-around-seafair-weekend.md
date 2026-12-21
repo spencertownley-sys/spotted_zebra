@@ -31,7 +31,7 @@ Sit back and enjoy it. For more ways to find live music in Seattle during the su
 
 ## Something fun: the Blue Angels and music
 
-If you want a song to go with the show, "Danger Zone" is the obvious pick. We wrote about it in [Behind the Song: "Danger Zone"](/blog/behind-the-song-danger-zone-kenny-loggins/).
+If you want a song to go with the show, "Danger Zone" is the obvious pick, and everyone will know the words.
 
 ## FAQ
 

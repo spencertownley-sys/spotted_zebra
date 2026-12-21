@@ -10,7 +10,7 @@ A good holiday party setlist isn't a pile of holiday songs. **It's a shape: easy
 People are still hanging coats and finding a drink. Pick songs that sound warm and don't ask for much.
 
 - "Valerie" by Mark Ronson and Amy Winehouse
-- "Black Horse and the Cherry Tree" by KT Tunstall
+- "Sunday Morning" by No Doubt
 - "Just What I Needed" by The Cars
 
 ## Stage two: first dancers
@@ -25,7 +25,7 @@ A couple of brave people will head for the floor. Give them something familiar w
 
 This is when you want a big sing-along, and when the whole room tends to join in.
 
-- "Love Shack" by The B-52s
+- "Take Your Mama" by Scissor Sisters
 - "Sex on Fire" by Kings of Leon
 - "Flowers" by Miley Cyrus
 - "You Shook Me All Night Long" by AC/DC

@@ -11,14 +11,14 @@ Nobody wants to shout over a drum solo while passing the potatoes. Early on, pic
 
 - **"American Girl" by Tom Petty and the Heartbreakers.** Easy to like and not too loud.
 - **"Go Your Own Way" by Fleetwood Mac.** It has a great groove and everyone knows it. Here's [the story behind it](/blog/behind-the-song-go-your-own-way-fleetwood-mac/).
-- **"Black Horse and the Cherry Tree" by KT Tunstall.** A good stomp-along song with a folk feel.
+- **"Long Train Runnin'" by The Doobie Brothers.** A good stomp-along song with a rolling feel.
 - **"Sweet Home Alabama" by Lynyrd Skynyrd.** It works for almost any crowd. See our [post about it](/blog/behind-the-song-sweet-home-alabama-lynyrd-skynyrd/).
 
 ## When the plates are cleared
 
 This is where things get louder. Now's the time for songs with a big chorus:
 
-- **"Love Shack" by The B-52's.** It's pure party. It also has a [fun backstory](/blog/behind-the-song-love-shack-the-b-52s/).
+- **"Take Your Mama" by Scissor Sisters.** It's pure party.
 - **"Mary Jane's Last Dance" by Tom Petty and the Heartbreakers.**
 - **"Valerie" by Mark Ronson with Amy Winehouse.**
 - **"Island in the Sun" by Weezer.** Sunny songs feel good on a gray November night.

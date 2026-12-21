@@ -10,7 +10,7 @@ description: "A Thanksgiving playlist for a crowded house with every age at the 
 The kitchen is hot, the timer is going and you need something that keeps you moving without taking over.
 
 - "Island in the Sun" by Weezer
-- "Crazy" by Gnarls Barkley
+- "Sunday Morning" by No Doubt
 - "Take Your Mama" by Scissor Sisters
 - "Lonely Boy" by The Black Keys
 
@@ -28,14 +28,14 @@ Football is on, and everyone has a strong opinion. Loud, simple and familiar wor
 
 - "We're an American Band" by Grand Funk Railroad
 - "Panama" by Van Halen
-- "Danger Zone" by Kenny Loggins
+- "You Really Got Me" by Van Halen
 - "Keep Your Hands to Yourself" by The Georgia Satellites (our [Behind the Song post](/blog/behind-the-song-keep-your-hands-to-yourself-georgia-satellites/) has the story)
 
 ## Cleanup
 
 This is the best part of the day for a singalong. Hands are wet and nobody's judging.
 
-- "Murder on the Dancefloor" by Sophie Ellis-Bextor
+- "Party in the U.S.A." by Miley Cyrus
 - "Times Like These" by Foo Fighters
 - "What's My Age Again?" by blink-182
 

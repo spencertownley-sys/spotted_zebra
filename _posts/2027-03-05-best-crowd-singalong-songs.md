@@ -1,9 +1,9 @@
 ---
 title: "The Best Crowd Singalong Songs (According to a Cover Band)"
-description: "The best singalong songs for a party or bar crowd, from \"Sweet Home Alabama\" and \"Love Shack\" to \"Sex on Fire\" and \"abcdefu,\" picked by Seattle cover band Spotted Zebra."
+description: "The best singalong songs for a party or bar crowd, from \"Sweet Home Alabama\" and \"Keep Your Hands to Yourself\" to \"Sex on Fire\" and \"Still into You,\" picked by Seattle cover band Spotted Zebra."
 ---
 
-The best crowd singalong songs have a chorus people learned without trying: "Sweet Home Alabama," "Love Shack," "Should I Stay or Should I Go," "Zombie," "Sex on Fire," "Party in the U.S.A." and "abcdefu" are some of the most reliable. When a whole room sings together, it stops feeling like a show and starts feeling like a party.
+The best crowd singalong songs have a chorus people learned without trying: "Sweet Home Alabama," "Keep Your Hands to Yourself," "Should I Stay or Should I Go," "Zombie," "Sex on Fire," "Party in the U.S.A." and "Still into You" are some of the most reliable. When a whole room sings together, it stops feeling like a show and starts feeling like a party.
 
 This is something you learn fast as a cover band. Some songs people dance to. Some they sing. The best ones do both. Here's our list, all from [our set](/jukebox/).
 
@@ -22,7 +22,7 @@ This is something you learn fast as a cover band. Some songs people dance to. So
 
 **"Go Your Own Way," Fleetwood Mac.** Somehow everyone knows all the words to the chorus.
 
-**"Love Shack," The B-52's.** Built for a room full of people shouting along.
+**"Keep Your Hands to Yourself," The Georgia Satellites.** A barroom stomp built for a room full of people singing along.
 
 **"You Shook Me All Night Long," AC/DC.** The chorus is pure crowd fuel. [Here's our version](https://www.youtube.com/watch?v=s-XQlZWeMeM).
 
@@ -46,11 +46,11 @@ This is something you learn fast as a cover band. Some songs people dance to. So
 
 ## The newer ones
 
-**"abcdefu," GAYLE.** A chorus made for yelling. [Watch us play it](https://www.youtube.com/watch?v=knw_B5gZYzk).
+**"Still into You," Paramore.** A bright chorus that's easy to sing along to.
 
 **"Flowers," Miley Cyrus.** The calmer singalong. People still sing it loud.
 
-**"Stay," The Kid LAROI and Justin Bieber.** [Here's our version](https://www.youtube.com/watch?v=3sN1RoTRcy4).
+**"Out of My League," Fitz and The Tantrums.** Upbeat, catchy and easy to join in on.
 
 ## How to use singalongs at a party
 
@@ -61,7 +61,7 @@ This is something you learn fast as a cover band. Some songs people dance to. So
 ## FAQ
 
 **What songs does everyone know the words to?**
-"Sweet Home Alabama," "Love Shack," "Zombie," "Sex on Fire" and "Party in the U.S.A." are a good start.
+"Sweet Home Alabama," "Keep Your Hands to Yourself," "Zombie," "Sex on Fire" and "Party in the U.S.A." are a good start.
 
 **What's a good last song for a party?**
 A big singalong, like "Sweet Home Alabama" or "Sex on Fire."

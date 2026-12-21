@@ -13,7 +13,7 @@ Their teens and early twenties ran from the early 2000s into the early 2010s. Th
 
 - "Are You Gonna Be My Girl," Jet
 - "Sex on Fire," Kings of Leon
-- "Crazy," Gnarls Barkley
+- "Somebody Told Me," The Killers
 - "Valerie," Mark Ronson and Amy Winehouse
 - "Party in the U.S.A.," Miley Cyrus
 - "Lonely Boy," The Black Keys
@@ -38,7 +38,7 @@ More in our [90s list](/blog/90s-songs-that-always-fill-the-dance-floor/).
 This crowd came of age in the 80s, with big choruses and bigger hair.
 
 - "You Shook Me All Night Long," AC/DC
-- "Love Shack," The B-52's
+- "Everybody Wants You," Billy Squier
 - "Should I Stay or Should I Go," The Clash
 - "Panama," Van Halen
 - "Don't Change," INXS
@@ -57,7 +57,7 @@ The best birthday moment is when the band plays the guest of honor's favorite so
 ## FAQ
 
 **What songs should I play at a 40th birthday party?**
-For a 2027 40th, mostly 2000s hits like "Sex on Fire," "Crazy" and "Valerie."
+For a 2027 40th, mostly 2000s hits like "Sex on Fire," "Somebody Told Me" and "Valerie."
 
 **What songs should I play at a 50th birthday party?**
 For a 2027 50th, 90s hits like "Zombie," "Just a Girl" and "Come Out and Play."

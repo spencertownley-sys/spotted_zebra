@@ -1,9 +1,9 @@
 ---
 title: "After the Fireworks: Songs for the Last Night of a Long Weekend"
-description: "A wind-down playlist for the last night of a holiday weekend, from Santeria and Black Horse and the Cherry Tree to Tom Petty and Fleetwood Mac."
+description: "A wind-down playlist for the last night of a holiday weekend, from Santeria and Sunday Morning to Tom Petty and Fleetwood Mac."
 ---
 
-The fireworks are over, the leftovers are in the fridge and tomorrow is a work day. The best songs for the last night of a long weekend are **relaxed, familiar and a little bittersweet**: think **"Santeria," "Black Horse and the Cherry Tree," "Mary Jane's Last Dance," "Go Your Own Way"** and **"Island in the Sun."**
+The fireworks are over, the leftovers are in the fridge and tomorrow is a work day. The best songs for the last night of a long weekend are **relaxed, familiar and a little bittersweet**: think **"Santeria," "Sunday Morning," "Mary Jane's Last Dance," "Go Your Own Way"** and **"Island in the Sun."**
 
 Today (July 5, 2027) is the observed holiday for the Fourth, so many people have one more day off. Here's what we'd put on.
 
@@ -11,7 +11,7 @@ Today (July 5, 2027) is the observed holiday for the Fourth, so many people have
 
 - **"Santeria" – Sublime.** A good porch song. [The story](/blog/behind-the-song-santeria-sublime/).
 - **"Island in the Sun" – Weezer.** Easy to hum, easy to leave on.
-- **"Black Horse and the Cherry Tree" – KT Tunstall.** Starts quiet, builds fast. [The story](/blog/behind-the-song-black-horse-and-the-cherry-tree-kt-tunstall/).
+- **"Sunday Morning" – No Doubt.** Mellow and warm, and a good way to end the night.
 
 ## A little singalong
 
@@ -21,7 +21,7 @@ Today (July 5, 2027) is the observed holiday for the Fourth, so many people have
 
 ## For the people still awake
 
-- **"Dancing with Myself" – Billy Idol.** For the one friend who won't go home.
+- **"Dancing with Myself" – Generation X.** For the one friend who won't go home.
 - **"The Boys of Summer" – The Ataris.** About summer ending, even though it's only July.
 
 You can find everything we play on our [Jukebox page](/jukebox/).

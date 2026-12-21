@@ -41,7 +41,7 @@ St. Patrick's Day parties are about singing loud with friends. These all work:
 - **"You Shook Me All Night Long," AC/DC.** [Watch us play it](https://www.youtube.com/watch?v=s-XQlZWeMeM).
 - **"Should I Stay or Should I Go," The Clash.** [Here's our version](https://www.youtube.com/watch?v=o0kJWJ4sjnw).
 - **"Sex on Fire," Kings of Leon.** The Followill family's anthem. [Watch us play it](https://www.youtube.com/watch?v=yqAKQAtSMLo).
-- **"Love Shack," The B-52's.** It's a party. Of course it fits.
+- **"Keep Your Hands to Yourself," The Georgia Satellites.** A barroom stomp that fits the night.
 
 More ideas in our list of [the best crowd singalong songs](/blog/best-crowd-singalong-songs/).
 

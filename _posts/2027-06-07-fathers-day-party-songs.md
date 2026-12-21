@@ -3,7 +3,7 @@ title: "Father's Day Party Songs Dads Actually Like"
 description: "A Father's Day playlist of songs dads love, from AC/DC, Tom Petty and Lynyrd Skynyrd to Metallica, The Cars and Queen, all from our live set."
 ---
 
-Father's Day 2027 is **Sunday, June 20**. The songs dads usually love are **guitar-driven classics**: **"You Shook Me All Night Long," "Sweet Home Alabama," "Mary Jane's Last Dance," "Enter Sandman," "Just What I Needed"** and **"Danger Zone."**
+Father's Day 2027 is **Sunday, June 20**. The songs dads usually love are **guitar-driven classics**: **"You Shook Me All Night Long," "Sweet Home Alabama," "Mary Jane's Last Dance," "Enter Sandman," "Just What I Needed"** and **"Panama."**
 
 ## Classic rock dad favorites
 
@@ -20,9 +20,9 @@ Father's Day 2027 is **Sunday, June 20**. The songs dads usually love are **guit
 - **"R.O.C.K. in the U.S.A." – John Mellencamp**
 - **"Come Out and Play" – The Offspring**
 
-## The movie-night songs
+## The bar-band favorites
 
-- **"Danger Zone" – Kenny Loggins**
+- **"Everybody Wants You" – Billy Squier**
 - **"Keep Your Hands to Yourself" – The Georgia Satellites**
 
 ## For dads who grew up in the 90s

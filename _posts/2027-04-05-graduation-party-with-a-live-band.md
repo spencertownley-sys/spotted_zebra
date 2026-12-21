@@ -23,7 +23,7 @@ From our set, these tend to bridge the gap:
 
 - **Classics for the older crowd:** "Crazy Little Thing Called Love" (Queen), "Go Your Own Way" (Fleetwood Mac), "American Girl" (Tom Petty)
 - **Songs the parents grew up on:** "Just a Girl" (No Doubt), "Santeria" (Sublime), "Flagpole Sitta" (Harvey Danger)
-- **Songs the grads actually know:** "abcdefu" (GAYLE), "Flowers" (Miley Cyrus), "Red Wine Supernova" (Chappell Roan), "Party in the U.S.A." (Miley Cyrus)
+- **Songs the grads actually know:** "Still into You" (Paramore), "Flowers" (Miley Cyrus), "Red Wine Supernova" (Chappell Roan), "Party in the U.S.A." (Miley Cyrus)
 
 The full list is on our [Jukebox page](/jukebox/). You can also send us a request list ahead of time.
 

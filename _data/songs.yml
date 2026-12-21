@@ -21,6 +21,7 @@ decades:
       - { title: "You Really Got Me", artist: "Van Halen", show: true }
       - { title: "I Want You to Want Me (Live)", artist: "Cheap Trick", show: true }
       - { title: "Crazy Little Thing Called Love", artist: "Queen", show: true }
+      - { title: "Sweet Home Alabama", artist: "Lynyrd Skynyrd", show: true }
 
   - name: "80s"
     blurb: "Big choruses, bigger hair."
@@ -96,4 +97,3 @@ decades:
 # Taken off the list in the band's song sheet notes. Flip to true to bring one back.
 retired:
   - { title: "Soak Up the Sun", artist: "Sheryl Crow", note: "\"Let's remove?\"", show: false }
-  - { title: "Sweet Home Alabama", artist: "Lynyrd Skynyrd", note: "\"Too thin\"", show: false }

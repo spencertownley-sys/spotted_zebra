@@ -14,7 +14,7 @@ Before kickoff, people are grabbing food and arguing about the spread. Keep the 
 1. **"We're an American Band," Grand Funk Railroad.** Cowbell, stadium energy, done.
 2. **"Long Train Runnin'," The Doobie Brothers.** A groove that sits well under conversation.
 3. **"American Girl," Tom Petty and the Heartbreakers.** Everyone knows it, nobody minds it.
-4. **"Soak Up the Sun," Sheryl Crow.** It's February in Seattle. We need it.
+4. **"Island in the Sun," Weezer.** It's February in Seattle. We need it.
 
 ## Kickoff: turn it up
 

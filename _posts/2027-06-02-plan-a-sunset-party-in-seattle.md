@@ -36,7 +36,7 @@ A band needs about 12 × 16 feet of flat ground, two or three outlets on separat
 
 ## Songs for golden hour
 
-Our picks: "Soak Up the Sun," "The Boys of Summer," "Island in the Sun," "Go Your Own Way" and "Santeria." See the [Jukebox page](/jukebox/).
+Our picks: "The Boys of Summer," "Island in the Sun," "Go Your Own Way" and "Santeria." See the [Jukebox page](/jukebox/).
 
 ## FAQ
 

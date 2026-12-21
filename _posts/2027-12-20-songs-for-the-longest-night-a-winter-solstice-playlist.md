@@ -13,7 +13,7 @@ If you want something heavier, **"Enter Sandman"** by Metallica is a lullaby gon
 
 ## Songs that fight back
 
-Then turn the lights up. **"Soak Up the Sun"** and **"Island in the Sun"** are about as far from a Seattle December as you can get, which is exactly why they work. People smile when they hear them, even when it's pouring outside.
+Then turn the lights up. **"Island in the Sun"** is about as far from a Seattle December as you can get, which is exactly why it works. People smile when they hear it, even when it's pouring outside.
 
 **"The Boys of Summer"** is a good bridge between the two moods, because it's about missing summer, which is something everybody understands on the 21st of December. Close out with **"Dancing with Myself"** by Billy Idol, so nobody leaves sad. We have a post about [where that song came from](/blog/behind-the-song-dancing-with-myself-billy-idol/).
 

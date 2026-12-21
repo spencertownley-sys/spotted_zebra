@@ -9,7 +9,6 @@ description: "A Labor Day playlist for the last big cookout of summer, with song
 
 Early in the day, you want songs that feel like sunshine and don't demand much attention.
 
-- **"Soak Up the Sun" by Sheryl Crow.** The unofficial anthem of the long weekend.
 - **"Island in the Sun" by Weezer.** Easy, slow and perfect for a lawn chair.
 - **"American Girl" by Tom Petty and the Heartbreakers.** A road-trip song at any tempo.
 
@@ -38,7 +37,7 @@ We have similar lists for [Memorial Day weekend](/blog/memorial-day-weekend-part
 ## FAQ
 
 **What's a good Labor Day song that isn't about work?**
-Plenty of party songs work: "Soak Up the Sun," "Island in the Sun" and "Love Shack" all fit.
+Plenty of party songs work: "Island in the Sun," "Love Shack" and "Santeria" all fit.
 
 **How many songs should a cookout playlist have?**
 About 40 to 50 songs covers a few hours without repeats.

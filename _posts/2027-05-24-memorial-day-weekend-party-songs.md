@@ -3,13 +3,12 @@ title: "Memorial Day Weekend Party Songs for Your Cookout"
 description: "A Memorial Day weekend playlist for a Seattle-area cookout or backyard party, from Sheryl Crow and Tom Petty to Sublime and Weezer."
 ---
 
-Memorial Day weekend is the unofficial start of summer, and in 2027 it falls on **May 29 to 31**. A cookout playlist should be **easy, upbeat and singable**: think **"Soak Up the Sun," "American Girl," "Santeria," "Island in the Sun," "Sweet Home Alabama"** and **"Long Train Runnin'."**
+Memorial Day weekend is the unofficial start of summer, and in 2027 it falls on **May 29 to 31**. A cookout playlist should be **easy, upbeat and singable**: think **"American Girl," "Santeria," "Island in the Sun," "Sweet Home Alabama"** and **"Long Train Runnin'."**
 
 ## The warm-up
 
 For the first hour, while the grill is heating up:
 
-- **"Soak Up the Sun" – Sheryl Crow**
 - **"Island in the Sun" – Weezer**
 - **"American Girl" – Tom Petty and the Heartbreakers**
 - **"Fly Away" – Lenny Kravitz**
@@ -47,7 +46,7 @@ See the whole list on our [Jukebox page](/jukebox/).
 Monday, May 31.
 
 **What songs should I play at a cookout?**
-Easy, upbeat songs people know: "Soak Up the Sun," "American Girl," "Island in the Sun" and "Santeria" are safe bets.
+Easy, upbeat songs people know: "American Girl," "Island in the Sun" and "Santeria" are safe bets.
 
 **Can a band play a Memorial Day party?**
 Yes, if you book early. [Send us your date](/#book).

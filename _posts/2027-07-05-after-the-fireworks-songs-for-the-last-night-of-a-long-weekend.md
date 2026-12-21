@@ -23,7 +23,6 @@ Today (July 5, 2027) is the observed holiday for the Fourth, so many people have
 
 - **"Dancing with Myself" – Billy Idol.** For the one friend who won't go home.
 - **"The Boys of Summer" – The Ataris.** About summer ending, even though it's only July.
-- **"Soak Up the Sun" – Sheryl Crow.** To pretend the weekend isn't over.
 
 You can find everything we play on our [Jukebox page](/jukebox/).
 

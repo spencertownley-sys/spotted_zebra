@@ -3,14 +3,13 @@ title: "Summer Road Trip Songs From Our Setlist"
 description: "A road trip playlist for Pacific Northwest summers, with songs to sing along to from Tom Petty, Lenny Kravitz, Sheryl Crow, Sublime and more."
 ---
 
-The best road trip songs are **easy to sing, good at volume and not too slow.** For a drive through the Pacific Northwest this summer, our picks are **"American Girl," "Fly Away," "Soak Up the Sun," "Long Train Runnin'," "Santeria"** and **"Sweet Home Alabama."**
+The best road trip songs are **easy to sing, good at volume and not too slow.** For a drive through the Pacific Northwest this summer, our picks are **"American Girl," "Fly Away," "Long Train Runnin'," "Santeria"** and **"Sweet Home Alabama."**
 
 ## Leaving town
 
 The first hour, when everyone's excited:
 
 - **"Fly Away" – Lenny Kravitz**
-- **"Soak Up the Sun" – Sheryl Crow**
 - **"Island in the Sun" – Weezer**
 
 ## On the highway

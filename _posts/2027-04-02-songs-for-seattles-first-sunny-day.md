@@ -5,11 +5,9 @@ description: "A playlist for the first real sunny day of spring in Seattle, from
 
 If you live in Seattle, you know the day. Sometime in spring the clouds finally break, it hits 65 degrees, and everyone in the city is outside at the same time. Patios fill up by noon. Somebody in your building has the windows open and a speaker going.
 
-That day needs a soundtrack. Here are the songs we'd play for it, all pulled from our own [song list](/jukebox/): **"Soak Up the Sun," "Island in the Sun," "The Boys of Summer," "Long Train Runnin'," "Go Your Own Way"** and more.
+That day needs a soundtrack. Here are the songs we'd play for it, all pulled from our own [song list](/jukebox/): **"Island in the Sun," "The Boys of Summer," "Long Train Runnin'," "Go Your Own Way"** and more.
 
 ## The obvious openers
-
-**"Soak Up the Sun" – Sheryl Crow.** It's right there in the title. This one is easy, bright and impossible to be grumpy during.
 
 **"Island in the Sun" – Weezer.** The "hip hip" part does the work. It's a song for sitting in the grass with a drink and not doing much.
 
@@ -45,7 +43,7 @@ A sunny weekend is a good excuse to throw something bigger than a barbecue. If y
 There's no fixed date. Warm, dry days usually start showing up in April and May, and summer in Seattle usually means July through September.
 
 **What are good songs for a spring party?**
-Upbeat songs people already know: "Soak Up the Sun," "Island in the Sun," "Long Train Runnin'," "Sweet Home Alabama" and "About Damn Time" are all safe bets.
+Upbeat songs people already know: "Island in the Sun," "Long Train Runnin'," "Sweet Home Alabama" and "About Damn Time" are all safe bets.
 
 **Can Spotted Zebra play an outdoor party?**
 Yes. We need about 12 × 16 feet of flat ground, power and some cover in case of rain. [Send us your date](/#book).

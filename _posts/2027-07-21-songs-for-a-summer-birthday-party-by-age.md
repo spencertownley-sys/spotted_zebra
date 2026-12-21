@@ -51,7 +51,6 @@ The 70s and early 80s.
 
 - **"Love Shack"**
 - **"About Damn Time"**
-- **"Soak Up the Sun"**
 - **"Murder on the Dancefloor"**
 
 See our full list on the [Jukebox page](/jukebox/), or read our [milestone birthday guide](/blog/milestone-birthday-party-with-a-live-band/) and [party songs for a 40th or 50th](/blog/party-songs-for-a-40th-or-50th-birthday/).

@@ -25,8 +25,6 @@ We have two lead singers, Vicki and Ann, so these songs are a big part of who we
 
 ## The 2000s
 
-**"Soak Up the Sun" – Sheryl Crow (2002).** Sunny, easy and always a crowd-pleaser.
-
 **"Murder on the Dancefloor" – Sophie Ellis-Bextor (2001).** A disco-pop hit that got a second life two decades later.
 
 **"Black Horse and the Cherry Tree" – KT Tunstall (2004).** The "woo-hoo" part is made for a crowd.

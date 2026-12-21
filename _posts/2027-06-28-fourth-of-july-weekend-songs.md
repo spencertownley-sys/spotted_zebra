@@ -15,7 +15,6 @@ For a Fourth of July party, the songs that work best are **American-themed class
 
 ## The cookout songs
 
-- **"Soak Up the Sun" – Sheryl Crow**
 - **"Long Train Runnin'" – The Doobie Brothers**
 - **"Island in the Sun" – Weezer**
 - **"Santeria" – Sublime**

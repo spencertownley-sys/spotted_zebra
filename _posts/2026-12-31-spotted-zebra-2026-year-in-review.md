@@ -31,7 +31,7 @@ A few things that happened between shows:
 - **We built out [the Jukebox](/jukebox/)**, a full list of the songs we play, from classic rock to this year's hits.
 - **We posted a lot of videos.** Full songs, short clips and plenty of us messing around at practice. They're all on our [YouTube channel](https://www.youtube.com/@SpottedZebraMusic).
 
-None of it happens without the five of us showing up to practice every week. If you haven't met us yet, here's [who we are](/blog/meet-the-band-spotted-zebra/).
+None of it happens without all of us showing up to practice every week. If you haven't met us yet, here's [who we are](/blog/meet-the-band-spotted-zebra/).
 
 ## Thank you
 

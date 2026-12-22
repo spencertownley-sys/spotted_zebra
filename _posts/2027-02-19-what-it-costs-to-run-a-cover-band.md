@@ -18,7 +18,7 @@ Let's pretend a band rented a room for two hours every week:
 
 That's before anyone buys a single guitar string.
 
-We practice in a basement. It's free, which is great, until you remember the temperature. We put an air purifier down there once and it turned red almost as soon as all five of us started playing. We're calling that a hidden cost: our lungs.
+We practice in a basement. It's free, which is great, until you remember the temperature. We put an air purifier down there once and it turned red almost as soon as we all started playing. We're calling that a hidden cost: our lungs.
 
 ## The PA system
 
@@ -39,7 +39,7 @@ Gear doesn't carry itself. Gas and load-in time both count. A drum kit is basica
 
 ## So how does a band even make this work?
 
-Mostly by loving it. Some bands split show money five ways after costs. Some put it back into gear. Some just keep going because it's fun and a room full of people singing "Flagpole Sitta" is hard to put a price on.
+Mostly by loving it. Some bands split show money evenly after costs. Some put it back into gear. Some just keep going because it's fun and a room full of people singing "Flagpole Sitta" is hard to put a price on.
 
 ## What this means if you're booking a band
 

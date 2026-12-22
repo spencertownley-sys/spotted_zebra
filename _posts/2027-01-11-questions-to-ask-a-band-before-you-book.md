@@ -32,7 +32,7 @@ If there's a program, the band should know about it ahead of time.
 ## About the space and sound
 
 **7. How much space do you need?**
-A five-piece band needs about 12 × 16 feet.
+A four-piece band needs about 12 × 16 feet.
 
 **8. Do you bring your own sound system?**
 Some bands do, some don't. We can bring one but prefer to use a venue's system when there is one. It matters for your price and your venue.
@@ -63,7 +63,7 @@ Ready to ask us? [Send us your date](/#book) and we'll answer all twelve.
 Ask about their song list, set length, setup time, space, sound, power, price, deposit and cancellation policy.
 
 **How much space does a band need?**
-About 12 × 16 feet for a five-piece band.
+About 12 × 16 feet for a four-piece band.
 
 **Do bands require a deposit?**
 Most do. Spotted Zebra takes a 25% deposit to hold a date.

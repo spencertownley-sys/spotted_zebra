@@ -25,7 +25,7 @@ The song opens with that bouncy, ska-flavored guitar part and the band's Orange 
 
 ## Why we play it
 
-It's one of the songs where the whole room seems to know every word, including people who weren't born in 1995. And it's a showcase for our singers, Vicki and Ann. Anything with a Gwen Stefani vocal is a workout.
+It's one of the songs where the whole room seems to know every word, including people who weren't born in 1995. And it's a showcase for Vicki. Anything with a Gwen Stefani vocal is a workout.
 
 Here's our version: [watch "Just a Girl" on YouTube](https://www.youtube.com/watch?v=-2fcZ-MbiZc).
 

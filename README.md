@@ -10,7 +10,7 @@ It's a static site built by GitHub Pages' built-in Jekyll. There's nothing to in
 | Feature | What it does |
 | --- | --- |
 | **Living zebra hero** | Animated, wavy zebra stripes that bend away from your cursor. Swap in a video loop any time (see "Homepage video" below). |
-| **Spotlight photo** | The band photo sits in the dark. A spotlight follows your cursor, and drifts across the band on its own when nobody's steering. |
+| **Spotlight photo** | The band photo sits in the dark. A spotlight follows your cursor, and drifts across the band on its own when nobody's steering. Off for now: the logo is in its place until there's a new band photo. |
 | **Play the Zebra** | At `/play/`: a playable zebra-stripe keyboard (mouse, touch drag, or keys `A`–`K`) with three sounds and a built-in drum beat. Runs on the Web Audio API with no audio files. |
 | **The Jukebox** | At `/jukebox/`: the full song list, grouped by decade, searchable, with a "Watch" button on every song we have a video of. |
 | **Press kit** | At `/press/`: bio, quick facts, venues, live videos, downloadable photo and logo. Prints cleanly to PDF. |
@@ -128,7 +128,15 @@ Posts with a future date won't appear until that day.
 
 **SEO tips:** post regularly (even one short post a month helps), mention places people search for ("Seattle", "Bellevue", "wedding band", "cover band"), link to your other posts, and write a real `description` for each one. The three starter posts are written in the band's voice but are generic, so edit them to sound like you.
 
-Images live in `assets/img/`. To swap the main band photo, replace `band.webp` (keep it square, about 1080px).
+Images live in `assets/img/`. **Band photo:** the logo stands in for it for now. To bring one back, add a square `band.webp` (about 1080px) and, in `index.html`, replace the `about__logo` block with:
+
+```html
+<div class="spotlight" id="spotlight">
+  <img src="/assets/img/band.webp" alt="Spotted Zebra" width="1080" height="1080" loading="lazy">
+  <div class="spotlight__shade" aria-hidden="true"></div>
+  <span class="spotlight__tag" aria-hidden="true">move to find us</span>
+</div>
+```
 
 ## Getting found on Google
 

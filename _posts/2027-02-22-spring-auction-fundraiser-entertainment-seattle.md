@@ -5,7 +5,7 @@ description: "How to add a live band to a Seattle school auction, gala or fundra
 
 The best way to use a live band at a school auction or fundraiser is to book them for after the paddle raise. The program runs on time, people have already given, and the band turns the end of the night into a party instead of a slow walk to the coat check. In Seattle, spring auction season runs from about March to May, so book by February if you can.
 
-We're Spotted Zebra, a five-piece cover band from Seattle, and we're happy to play any kind of show, fundraisers included. Here's how to make live music work at yours.
+We're Spotted Zebra, a four-piece cover band from Seattle, and we're happy to play any kind of show, fundraisers included. Here's how to make live music work at yours.
 
 ## When is auction season?
 

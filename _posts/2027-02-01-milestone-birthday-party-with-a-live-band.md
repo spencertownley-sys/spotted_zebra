@@ -11,7 +11,7 @@ Birthday parties are some of our favorite gigs. Everyone in the room is there fo
 
 **Book early.** Friday and Saturday nights go first, especially in spring and summer. Six to eight weeks is comfortable. Two weeks can work if you're flexible.
 
-**Check the space.** A five-piece band like ours needs about 12 × 16 feet, two or three outlets on separate circuits, and a place to unload close by. A garage, a living room with the furniture pushed back, a patio or a small event room can all work. We go into the details in [what a cover band needs from a venue](/blog/what-a-cover-band-needs-from-a-venue/).
+**Check the space.** A four-piece band like ours needs about 12 × 16 feet, two or three outlets on separate circuits, and a place to unload close by. A garage, a living room with the furniture pushed back, a patio or a small event room can all work. We go into the details in [what a cover band needs from a venue](/blog/what-a-cover-band-needs-from-a-venue/).
 
 **Think about the neighbors.** If it's at home, let them know, or better yet, invite them. Outdoors, plan to wrap the music up by about 10 p.m.
 
@@ -44,7 +44,7 @@ A live band for a private party in the Seattle area usually starts around $400. 
 ## A few small things that help
 
 - **Name someone as the band's contact for the night.** Not the guest of honor. They should be having fun.
-- **Put water out for the band.** Five people singing for two hours get thirsty.
+- **Put water out for the band.** Four people playing for two hours get thirsty.
 - **Clear a dance floor.** Even a small one. If there's nowhere to dance, people won't.
 - **Keep it a surprise if you want.** The band can set up while the guest of honor is out. Just plan for about an hour of setup time.
 

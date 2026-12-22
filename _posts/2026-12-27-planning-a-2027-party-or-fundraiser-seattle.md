@@ -33,7 +33,7 @@ In the Seattle area, live cover bands typically start around $400 for a private 
 
 ## What the band needs from you
 
-- About 12 × 16 feet of space for a five-piece band
+- About 12 × 16 feet of space for a four-piece band
 - A couple of power outlets on separate circuits
 - A sound system if the venue has one (we can bring our own, but we prefer the venue's)
 - A rough timeline, so we know when to play and when to stay quiet

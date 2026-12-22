@@ -22,7 +22,7 @@ Our [Gig Builder](/#book) asks for exactly these details, so you can send it all
 
 ## What a band needs from you on short notice
 
-- **Space:** about 12 × 16 ft for a five-piece band
+- **Space:** about 12 × 16 ft for a four-piece band
 - **Power:** a couple of outlets on separate circuits
 - **A loading spot** close to the stage
 - **A timeline:** when guests arrive, when dinner and toasts happen, and when people will want to dance

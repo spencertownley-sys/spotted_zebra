@@ -35,7 +35,7 @@ Amy Winehouse died in 2011, at 27. "Valerie" is now one of the songs she's best 
 
 ## Playing it live
 
-We play the Ronson and Winehouse version. It's a showcase for our singers, and it sits nicely next to other songs from the 2000s like "Somebody Told Me" and "Are You Gonna Be My Girl." See more in our [2000s list](/blog/2000s-songs-that-fill-the-dance-floor/), or browse everything on [the Jukebox](/jukebox/).
+We play the Ronson and Winehouse version. It's a showcase for Vicki, and it sits nicely next to other songs from the 2000s like "Somebody Told Me" and "Are You Gonna Be My Girl." See more in our [2000s list](/blog/2000s-songs-that-fill-the-dance-floor/), or browse everything on [the Jukebox](/jukebox/).
 
 ## FAQ
 

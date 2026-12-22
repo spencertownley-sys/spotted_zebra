@@ -22,7 +22,7 @@ Thanksgiving weekend is the one Saturday a year when everyone's back in town and
 ## Who's playing
 
 - **Pink-182** opens the night as a Blink-182 tribute band, so expect every pop-punk singalong you screamed in the car in 1999.
-- **Spotted Zebra** (that's us) is a five-piece Seattle cover band playing classic rock, 80s hits, 90s grunge, 2000s alternative and modern bangers. Want a preview? Here's [every song we play](/jukebox/).
+- **Spotted Zebra** (that's us) is a four-piece Seattle cover band playing classic rock, 80s hits, 90s grunge, 2000s alternative and modern bangers. Want a preview? Here's [every song we play](/jukebox/).
 - **Lark vs Owl** closes it out with a fun, energetic show full of original music.
 
 ## Show details

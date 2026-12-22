@@ -17,7 +17,7 @@ It went viral on YouTube soon after it came out in late 2011. The video was late
 
 ## Why we play it
 
-Two people made this song, which means a five-piece band has plenty of room to fill it out. The riff is simple and heavy, and the chorus is the kind you can yell without knowing any other words. It slots right into a set next to [other songs with great guitar riffs](/blog/songs-with-great-guitar-riffs/).
+Two people made this song, which means a four-piece band has plenty of room to fill it out. The riff is simple and heavy, and the chorus is the kind you can yell without knowing any other words. It slots right into a set next to [other songs with great guitar riffs](/blog/songs-with-great-guitar-riffs/).
 
 If you like duo-driven rock, you may also like our post on [the story behind "Seven Nation Army"](/blog/behind-the-song-seven-nation-army/). The full list of what we play is on our [Jukebox page](/jukebox/).
 

@@ -7,7 +7,7 @@ description: "What to look for in a venue when you want live music: space, power
 
 ## Start with space
 
-A five-piece band needs about 12 by 16 feet for gear and players, with room around it so guests can still move. A venue can look big and still be awkward if the only open area is a narrow hallway. Walk the room and picture the band against one wall with the dance floor in front.
+A four-piece band needs about 12 by 16 feet for gear and players, with room around it so guests can still move. A venue can look big and still be awkward if the only open area is a narrow hallway. Walk the room and picture the band against one wall with the dance floor in front.
 
 ## Check the power
 

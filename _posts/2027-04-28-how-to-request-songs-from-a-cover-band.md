@@ -30,7 +30,7 @@ We're happy to take requests for songs we don't play yet. With enough notice, we
 - **Pick one or two.** Not a whole new setlist.
 - **Send a link** to the exact version you want.
 
-Some songs just don't translate to a five-piece band. If that's the case, we'll tell you and suggest something close.
+Some songs just don't translate to a four-piece band. If that's the case, we'll tell you and suggest something close.
 
 ## Asking at the show
 

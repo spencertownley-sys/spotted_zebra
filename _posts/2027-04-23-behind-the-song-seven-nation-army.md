@@ -29,7 +29,7 @@ Somewhere along the way, the riff escaped the song. Sports crowds around the wor
 
 "Sweet Dreams (Are Made of This)" by Eurythmics came out in 1983. Annie Lennox's vocal, over that cold synth line, is one of the defining sounds of the 80s.
 
-The two songs fit together better than you'd think. Both are built on short, repeating, minor-key riffs. Both are a little menacing. Pomplamoose did a mashup of the two, and we built our version from there. It's one of the songs in our set where the band gets to stretch out, and our singers get to trade Annie Lennox and Jack White lines.
+The two songs fit together better than you'd think. Both are built on short, repeating, minor-key riffs. Both are a little menacing. Pomplamoose did a mashup of the two, and we built our version from there. It's one of the songs in our set where the band gets to stretch out, and the vocals move between Annie Lennox and Jack White lines.
 
 Want more songs like this? Our [classic rock songs everyone knows](/blog/classic-rock-songs-everyone-knows/) and [2000s songs that fill the dance floor](/blog/2000s-songs-that-fill-the-dance-floor/) posts are good next reads. Or see every song we play on our [Jukebox page](/jukebox/).
 

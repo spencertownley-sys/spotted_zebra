@@ -25,7 +25,7 @@ The easiest way to avoid a complaint is to invite the people who'd complain. At 
 
 ## Space
 
-A five-piece band needs about **12 × 16 feet**. It should be:
+A four-piece band needs about **12 × 16 feet**. It should be:
 
 - **Flat and level.** A patio, deck or flat lawn.
 - **Close to power.** See below.

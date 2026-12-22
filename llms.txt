@@ -12,7 +12,7 @@ sitemap: false
 
 - [Booking form (Gig Builder)](https://spottedzebra.party/#book): date, crowd size, decades and song requests.
 - Email: contact@spottedzebra.party
-- [Press kit (EPK)](https://spottedzebra.party/press/): bio, quick facts, live videos, photos, logo.
+- [Press kit (EPK)](https://spottedzebra.party/press/): bio, quick facts, live videos, logo.
 
 ## Music
 

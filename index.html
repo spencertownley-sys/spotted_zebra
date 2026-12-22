@@ -111,12 +111,10 @@ layout: null
       </div>
     </section>
 
-    <!-- ABOUT: spotlight photo -->
+    <!-- ABOUT: the logo stands in until there's a new band photo (see README, "Band photo") -->
     <section class="about" id="about">
-      <div class="spotlight" id="spotlight">
-        <img src="/assets/img/band.webp" alt="Spotted Zebra leaning against a weathered cinder-block wall with the band name painted on it" width="1080" height="1080" loading="lazy">
-        <div class="spotlight__shade" aria-hidden="true"></div>
-        <span class="spotlight__tag" aria-hidden="true">move to find us</span>
+      <div class="about__logo">
+        <img src="/assets/img/logo.png" alt="Spotted Zebra logo" width="800" height="800" loading="lazy">
       </div>
       <div class="about__text">
         <p class="eyebrow">About the band</p>
@@ -176,7 +174,9 @@ layout: null
     </section>
     {%- endif %}
 
-    <!-- PHOTOS: everything in assets/photos/ -->
+    <!-- PHOTOS: everything in assets/photos/, hidden while the folder is empty -->
+    {%- include photo-list.html %}
+    {%- if photos.size > 0 %}
     <section class="photos" id="photos">
       <div class="section-head section-head--row">
         <div>
@@ -187,6 +187,7 @@ layout: null
       </div>
       {% include photo-grid.html limit=8 compact=true %}
     </section>
+    {%- endif %}
 
     <!-- BLOG: latest posts -->
     {%- if site.posts.size > 0 %}

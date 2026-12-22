@@ -10,5 +10,10 @@ permalink: /photos/
   <p>Shows, parties, rehearsals and the occasional zebra sighting. Tap any photo to see it big.</p>
 </section>
 <section class="page-body">
+  {% include photo-list.html %}
+  {%- if photos.size > 0 %}
   {% include photo-grid.html %}
+  {%- else %}
+  <p>New photos are on the way. Until then, <a href="/videos/">watch us play</a>.</p>
+  {%- endif %}
 </section>

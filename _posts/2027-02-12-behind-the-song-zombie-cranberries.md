@@ -31,7 +31,7 @@ Dolores O'Riordan died in January 2018. That same year, the American metal band 
 
 ## Playing it live
 
-"Zombie" is a big song for our singers, and it lands best when the room is ready for it. We don't open with it. We play it once people have been dancing for a while and are ready to belt something together. It's in our [90s favorites](/blog/90s-songs-that-always-fill-the-dance-floor/) and it's on [the Jukebox](/jukebox/).
+"Zombie" is a big song to sing, and it lands best when the room is ready for it. We don't open with it. We play it once people have been dancing for a while and are ready to belt something together. It's in our [90s favorites](/blog/90s-songs-that-always-fill-the-dance-floor/) and it's on [the Jukebox](/jukebox/).
 
 ## FAQ
 

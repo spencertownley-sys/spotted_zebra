@@ -28,7 +28,7 @@ A live band is at its best when it's the main event, not background music, so sa
 
 Ask your venue (or tell the band) about:
 
-- **Space:** a five-piece band needs roughly a 12 × 16 ft area
+- **Space:** a four-piece band needs roughly a 12 × 16 ft area
 - **Power:** a couple of standard outlets on separate circuits near the stage
 - **Sound:** whether the venue has a sound system the band can use. Many bands, including us, can bring one, but a venue-provided system makes setup faster and the sound better suited to the room.
 - **Load-in:** where the band can unload, and when

@@ -15,7 +15,7 @@ A lot of Americans first heard this song in an Apple iPod commercial. Apple also
 
 ## Why it works with a band
 
-There are no tricks here. It's drums, bass, guitar and a singer who sounds like he's yelling over the whole room. That's the best kind of song to play live, because a five-piece band can sound exactly like the record with nothing extra added.
+There are no tricks here. It's drums, bass, guitar and a singer who sounds like he's yelling over the whole room. That's the best kind of song to play live, because a four-piece band can sound exactly like the record with nothing extra added.
 
 It's also short and tight. The first notes are enough to make people turn around. You can watch us play it on [YouTube](https://www.youtube.com/watch?v=RVlfVm-uO_o), and the full song list is on our [Jukebox page](/jukebox/).
 

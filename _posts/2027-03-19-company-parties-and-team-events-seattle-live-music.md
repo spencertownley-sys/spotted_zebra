@@ -32,7 +32,7 @@ Ask for a **clean set**. A good band will skip or edit songs with explicit lyric
 
 ## What the venue needs
 
-A five-piece band needs about 12 × 16 feet of space, two or three outlets on separate circuits, and about an hour to set up. If the venue has a sound system, ask if the band can use it. We prefer that, but we can bring our own. Our full list is in [what a cover band needs from a venue](/blog/what-a-cover-band-needs-from-a-venue/).
+A four-piece band needs about 12 × 16 feet of space, two or three outlets on separate circuits, and about an hour to set up. If the venue has a sound system, ask if the band can use it. We prefer that, but we can bring our own. Our full list is in [what a cover band needs from a venue](/blog/what-a-cover-band-needs-from-a-venue/).
 
 ## Budget
 

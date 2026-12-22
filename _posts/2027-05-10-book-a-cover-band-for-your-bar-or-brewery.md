@@ -13,7 +13,7 @@ Friday and Saturday are the classic choices, but a Thursday or Sunday afternoon 
 
 Bands need:
 
-- **Floor space.** Five people with a drum kit need about 12 × 16 feet. See [what a cover band needs from a venue](/blog/what-a-cover-band-needs-from-a-venue/).
+- **Floor space.** Four people with a drum kit need about 12 × 16 feet. See [what a cover band needs from a venue](/blog/what-a-cover-band-needs-from-a-venue/).
 - **Power.** Two or three outlets on separate circuits.
 - **Load-in access.** A way to get gear in without carrying it through a packed room.
 - **Sound.** If you have a house PA, tell the band. We prefer the venue's system when there is one.

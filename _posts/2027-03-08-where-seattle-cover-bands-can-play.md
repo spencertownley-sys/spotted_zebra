@@ -5,7 +5,7 @@ description: "A guide for local musicians: the kinds of Seattle-area venues that
 
 In the Seattle area, cover bands mostly play **neighborhood bars**, **shared bills with other local bands**, **unusual small rooms** like shops and restaurants that host shows, and **private events** like birthdays, company parties and fundraisers. Big clubs rarely book cover bands on their own, so the way in is usually a friendly bar, a good draw and a few bands to share the night with.
 
-We're Spotted Zebra, a five-piece cover band that's been playing around Seattle since 2021. This is the guide we wish we'd had when we started. It's for other local musicians, so share it with anyone starting a band.
+We're Spotted Zebra, a four-piece cover band that's been playing around Seattle since 2021. This is the guide we wish we'd had when we started. It's for other local musicians, so share it with anyone starting a band.
 
 ## The rooms we've played
 

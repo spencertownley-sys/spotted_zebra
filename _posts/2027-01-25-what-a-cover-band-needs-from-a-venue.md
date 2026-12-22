@@ -3,13 +3,13 @@ title: "What a Cover Band Needs From a Venue or Host"
 description: "What a live band needs to play your party or venue: stage space, power, sound, load-in, timing and the small things that make the night go smoothly. A host's checklist from a Seattle band."
 ---
 
-A five-piece cover band needs about 12 × 16 feet of space, two or three outlets on separate circuits, somewhere close to unload gear, about an hour to set up, and a sound system if the venue has one. Get those sorted and the rest of the night takes care of itself.
+A four-piece cover band needs about 12 × 16 feet of space, two or three outlets on separate circuits, somewhere close to unload gear, about an hour to set up, and a sound system if the venue has one. Get those sorted and the rest of the night takes care of itself.
 
 We play bars, backyards and event spaces, and these are the things that make the difference between an easy setup and a stressful one.
 
 ## Space
 
-Plan for about **12 × 16 feet** for a five-piece band, which means drums, two amps, keyboard or guitar stands and room to move. Put the band at one end of the room and keep the space in front clear. That's your dance floor.
+Plan for about **12 × 16 feet** for a four-piece band, which means drums, two amps, keyboard or guitar stands and room to move. Put the band at one end of the room and keep the space in front clear. That's your dance floor.
 
 If the room is tight, tell the band ahead of time. A good band can squeeze down a little, but drums take up the space they take up.
 
@@ -54,7 +54,7 @@ Our [press kit](/press/) has the basics, and we're happy to talk through your sp
 ## FAQ
 
 **How much space does a band need to play?**
-About 12 × 16 feet for a five-piece band.
+About 12 × 16 feet for a four-piece band.
 
 **What power does a band need?**
 Two or three standard outlets, ideally on separate circuits.

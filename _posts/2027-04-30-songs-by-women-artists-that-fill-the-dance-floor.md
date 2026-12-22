@@ -1,11 +1,11 @@
 ---
 title: "Songs by Women Artists That Always Get People Dancing"
-description: "The songs by women artists that pack the dance floor at our shows, from Blondie, No Doubt, Hole and the Cranberries to Lizzo, Miley Cyrus, Chappell Roan and Lola Young."
+description: "The songs by women artists that pack the dance floor at our shows, from Blondie, No Doubt, Hole and the Cranberries to Paramore, Miley Cyrus and Chappell Roan."
 ---
 
 Some of the biggest moments in our set are songs by women artists. The ones that get people dancing every time: **"One Way or Another" (Blondie), "Just a Girl" (No Doubt), "Zombie" (The Cranberries), "Celebrity Skin" (Hole), "Only Happy When It Rains" (Garbage), "Flowers" (Miley Cyrus)** and **"Red Wine Supernova" (Chappell Roan).**
 
-We have two lead singers, Vicki and Ann, so these songs are a big part of who we are. Here's the list, decade by decade, all from our [Jukebox](/jukebox/).
+Vicki sings lead for us, so these songs are a big part of who we are. Here's the list, decade by decade, all from our [Jukebox](/jukebox/).
 
 ## The 70s and 80s
 
@@ -17,7 +17,7 @@ We have two lead singers, Vicki and Ann, so these songs are a big part of who we
 
 **"Just a Girl" – No Doubt (1995).** Gwen Stefani's breakthrough. We wrote about [the story behind it](/blog/behind-the-song-just-a-girl-no-doubt/). [Watch our version](https://www.youtube.com/watch?v=-2fcZ-MbiZc).
 
-**"Zombie" – The Cranberries (1994).** Dolores O'Riordan's voice is impossible to imitate, and our singers go for it anyway. More in [Behind the Song: "Zombie"](/blog/behind-the-song-zombie-cranberries/).
+**"Zombie" – The Cranberries (1994).** Dolores O'Riordan's voice is impossible to imitate, and we go for it anyway. More in [Behind the Song: "Zombie"](/blog/behind-the-song-zombie-cranberries/).
 
 **"Celebrity Skin" – Hole (1998).** Courtney Love, loud guitars and pure attitude.
 
@@ -47,7 +47,7 @@ We have two lead singers, Vicki and Ann, so these songs are a big part of who we
 "One Way or Another," "Just a Girl," "Only Happy When It Rains," "Still into You," "Flowers" and "Red Wine Supernova" all fill dance floors.
 
 **Does Spotted Zebra have female singers?**
-Yes. Vicki and Ann share lead vocals, with Spencer on backup vocals.
+Yes. Vicki sings lead, with Spencer on backup vocals.
 
 **Can I request a song by a specific artist?**
 Yes. See [how to make song requests to a cover band](/blog/how-to-request-songs-from-a-cover-band/).

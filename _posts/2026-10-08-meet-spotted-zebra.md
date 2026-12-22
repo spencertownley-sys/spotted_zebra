@@ -1,13 +1,13 @@
 ---
 title: "Meet Spotted Zebra, Seattle's Party Cover Band"
-description: "Who we are, what we play and where you can catch us. A quick intro to Spotted Zebra, a five-piece cover band from the Seattle area."
+description: "Who we are, what we play and where you can catch us. A quick intro to Spotted Zebra, a four-piece cover band from the Seattle area."
 ---
 
 If you've ended up here, there's a decent chance you've seen us at a bar or a backyard party somewhere around Seattle and wondered who those people with the zebra logo were. Hi. We're **Spotted Zebra**.
 
 ## How we got here
 
-Spotted Zebra started in late 2021, and like most bands, it took a few rounds to get the lineup right. The five of us found our current form in early 2024, and we've been playing bars and parties around the greater Seattle area ever since.
+Spotted Zebra started in late 2021, and like most bands, it took a few rounds to get the lineup right. The four of us came together in early 2024, and we've been playing bars and parties around the greater Seattle area ever since.
 
 ## What we play
 

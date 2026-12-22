@@ -3,13 +3,13 @@ title: "How to Throw a Holiday House Party With a Live Band in Seattle"
 description: "Planning a holiday house party with a live band in Seattle? Space, power, neighbors, quiet hours, timing and what it costs, from a band that plays house parties."
 ---
 
-**Quick answer:** To host a holiday house party with a live band in Seattle, you need about a **12 × 16 ft** space for a five-piece band, **two or three outlets on separate circuits**, and a plan to **wrap up the loud part by 10 PM**, when Seattle's residential quiet hours begin. Book **4–8 weeks ahead** for December weekends. Private parties typically **start around $400**.
+**Quick answer:** To host a holiday house party with a live band in Seattle, you need about a **12 × 16 ft** space for a four-piece band, **two or three outlets on separate circuits**, and a plan to **wrap up the loud part by 10 PM**, when Seattle's residential quiet hours begin. Book **4–8 weeks ahead** for December weekends. Private parties typically **start around $400**.
 
 A band in the living room turns a holiday party into the one everyone talks about until next December. Here's how to pull it off without blowing a fuse or annoying the neighbors.
 
 ## 1. Find the space
 
-A five-piece band needs roughly **12 × 16 ft**. Good spots:
+A four-piece band needs roughly **12 × 16 ft**. Good spots:
 
 - a **cleared living room** or open-plan kitchen and living area
 - a **garage** (warm it up, and put down a rug to tame the echo)
@@ -57,7 +57,7 @@ Private parties with a live cover band in Seattle typically **start around $400*
 ## FAQ
 
 **How much space does a band need at a house party?**
-About 12 × 16 ft for a five-piece band, plus room in front to dance.
+About 12 × 16 ft for a four-piece band, plus room in front to dance.
 
 **What time does a party band have to stop in Seattle?**
 Seattle's residential quiet hours start at 10 PM, so plan for the band to finish by then.

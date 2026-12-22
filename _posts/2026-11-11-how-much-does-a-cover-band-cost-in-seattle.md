@@ -23,7 +23,7 @@ These are starting points, not final prices. Your quote depends on the details b
 
 **2. How long you want music.** Most quotes cover a set amount of playing time. Ask what it costs to add a set.
 
-**3. Number of musicians.** A five-piece band is five people's night of work, plus rehearsal, gear and travel. Duos and trios cost less but sound smaller.
+**3. Number of musicians.** A four-piece band is four people's night of work, plus rehearsal, gear and travel. Duos and trios cost less but sound smaller.
 
 **4. Sound system.** Many venues have one the band can plug into. If yours doesn't, the band brings its own, which can add to the quote. Spotted Zebra can bring a sound system but prefers to use the venue's.
 

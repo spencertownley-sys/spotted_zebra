@@ -17,7 +17,7 @@ channel: https://www.youtube.com/@SpottedZebraMusic
 videos:
   - { id: yqAKQAtSMLo, song: "Sex on Fire", artist: "Kings of Leon", featured: true, show: true }
   - { id: o0kJWJ4sjnw, song: "Should I Stay or Should I Go", artist: "The Clash", featured: true, show: true }
-  - { id: knw_B5gZYzk, song: "abcdefu", artist: "Gayle", featured: true, show: true }
+  - { id: knw_B5gZYzk, song: "abcdefu", artist: "Gayle", show: false }
   - { id: s-XQlZWeMeM, song: "You Shook Me All Night Long", artist: "AC/DC", featured: true, show: true }
   - { id: 8zX0w-uO2iM, song: "She Sells Sanctuary", artist: "The Cult", featured: true, show: true }
   - { id: bieJ__ebdds, song: "Rock and Roll", artist: "Led Zeppelin", note: "Old footage", show: true }
@@ -26,13 +26,13 @@ videos:
   - { id: kPxmXKnPico, song: "Flagpole Sitta", artist: "Harvey Danger", featured: true, show: true }
   - { id: -2fcZ-MbiZc, song: "Just a Girl", artist: "No Doubt", featured: true, show: true }
   - { id: mSCY4f2GPr0, song: "Drum Show", artist: "Twenty One Pilots", show: true }
-  - { id: RVlfVm-uO_o, song: "Are You Gonna Be My Girl", artist: "Jet", show: true }
+  - { id: RVlfVm-uO_o, song: "Are You Gonna Be My Girl", artist: "Jet", featured: true, show: true }
   - { id: HxooD4Eu_io, song: "Bassist proves he's actually a rapper", show: true }
   - { id: J3bG76gZ7CM, song: "Live at Retro Emporium", show: true }
   - { id: lEYze4neGn4, song: "(You Gotta) Fight for Your Right", artist: "Beastie Boys", show: true }
   - { id: v1XksP0Ge98, song: "The Encore", show: true }
-  - { id: u9auXeTyPWE, song: "d£aler", artist: "Lola Young", show: true }
-  - { id: 3sN1RoTRcy4, song: "Stay", artist: "The Kid LAROI & Justin Bieber", show: true }
+  - { id: u9auXeTyPWE, song: "d£aler", artist: "Lola Young", show: false }
+  - { id: 3sN1RoTRcy4, song: "Stay", artist: "The Kid LAROI & Justin Bieber", show: false }
   - { id: WZGlTMmjfzo, song: "Blow", artist: "Ed Sheeran", show: true }
   - { id: IyX7nA9ryz4, song: "The Door", artist: "Teddy Swims", show: true }
   - { id: XcHt0yC4YpE, song: "Wet Dream", artist: "Wet Leg", show: true }
@@ -60,4 +60,4 @@ shorts:
   - { id: LhlUKlkI5gs, title: "Bassists always live in their own world", show: true }
   - { id: HWmskTFhzYY, title: "Every band has them", show: true }
   # Promotes a past show (Feb 6, 2026 at Jules Maes Saloon).
-  - { id: WU-DYBd0jtE, title: "How would you describe our music?", show: false }
+  - { id: WU-DYBd0jtE, title: "How would you describe our music?", show: true }
